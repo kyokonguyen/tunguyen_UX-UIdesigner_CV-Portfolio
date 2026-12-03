@@ -57,9 +57,6 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 .tag p{margin:0;padding-left:calc(40 * var(--u));font-weight:500;font-size:calc(44 * var(--u));line-height:1.2;text-transform:uppercase;white-space:nowrap}
 .avatar{flex:none;width:calc(233 * var(--u));aspect-ratio:233/454;border-radius:calc(64 * var(--u));overflow:hidden;box-shadow:0 4px 4px rgba(0,0,0,.25)}
 .avatar img,.avatar video{display:block;width:100%;height:100%;object-fit:cover}
-.avatar picture{display:block;width:100%;height:100%}
-.avatar img{pointer-events:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-.avatar video::-webkit-media-controls{display:none!important}
 .ctas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px clamp(40px,6vw,120px)}
 @media (max-width:480px){.ctas{flex-wrap:nowrap;gap:22px}.ctas .cta{font-size:15px;gap:6px;padding-inline:0}.ctas .cta svg{width:1.2em;height:1.2em}}
 .cta{display:inline-flex;align-items:center;gap:20px;min-height:44px;padding:8px 4px;color:var(--teal);font-weight:700;font-size:clamp(18px,1.67vw,32px);text-decoration:none;border-radius:6px}
@@ -851,7 +848,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
         </div>
       </div>
       <div class="avatar">
-        <picture><source srcset="avatar-walk.webp" media="(prefers-reduced-motion: reduce)"><img id="avatar-vid" src="avatar-walk-anim.webp" width="320" height="624" decoding="async" fetchpriority="high" alt="Animated avatar of Tu Cam walking with her cat through a sunny garden"></picture>
+        <video id="avatar-vid" src="avatar-walk.mp4" poster="avatar-walk.webp" width="466" height="908" muted loop playsinline autoplay preload="auto" aria-label="Animated avatar of Tu Cam walking with her cat through a sunny garden"></video>
       </div>
     </div>
   </section>
@@ -2468,7 +2465,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
     if (!view) {
       home.hidden = false; book.hidden = true;
       const av = document.getElementById('avatar-vid');
-      
+      if (av && !matchMedia('(prefers-reduced-motion: reduce)').matches) av.play().catch(() => {});
       document.title = 'Tu Cam’s Portfolio';
       fit(); window.scrollTo(0, 0); return;
     }
