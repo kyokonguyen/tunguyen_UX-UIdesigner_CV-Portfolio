@@ -428,6 +428,187 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 @container cs (max-width:560px){.tl-work{margin-left:0;max-width:100%}}
 .tl-work{box-sizing:border-box;width:auto}
 
+/* ---------- Designing with Claude ---------- */
+.cl{--nv:#7c5cff;--nv2:#5326ec}
+.cl-lead{margin:0;font-size:18px;line-height:1.7;color:#ededf2;max-width:900px}
+.cl-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+.cl-chips li{padding:6px 14px;border:1px solid #3a3a42;border-radius:999px;background:#26262b;font-size:14px;font-weight:600;color:#e4e1ff}
+.cl-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.cl-btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:12px;background:linear-gradient(120deg,#5326ec,#7c5cff);color:#fff;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 14px 28px -12px rgba(83,38,236,.75);transition:transform .2s,box-shadow .2s}
+.cl-btn:hover{transform:translateY(-2px);box-shadow:0 18px 34px -12px rgba(124,92,255,.85)}
+.cl-btn svg,.cl-link svg{width:18px;height:18px;flex:none}
+.cl-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#b9a8ff;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.cl-link:hover{color:#d6cbff}
+.cl-link:hover svg{transform:translateX(3px)}
+.cl-link svg{transition:transform .2s}
+.cl-feature{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:center}
+.cl-hero{position:relative;display:block;border-radius:20px;overflow:hidden;border:1px solid #34315a;box-shadow:0 30px 60px -30px rgba(83,38,236,.6)}
+.cl-hero img{display:block;width:100%;height:auto;transition:transform .5s}
+.cl-hero:hover img{transform:scale(1.03)}
+.cl-live{position:absolute;left:16px;top:16px;display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(7,5,24,.72);backdrop-filter:blur(6px);color:#fff;font-size:13px;font-weight:700;letter-spacing:.02em}
+.cl-ping{position:relative;width:8px;height:8px;border-radius:50%;background:#19b36b}
+.cl-ping::after{content:"";position:absolute;inset:0;border-radius:50%;background:#19b36b;animation:clPing 1.6s ease-out infinite}
+@keyframes clPing{to{transform:scale(2.8);opacity:0}}
+.cl-feature-t p{margin:0 0 16px;line-height:1.7}
+.cl-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 16px}
+.cl-stats div{padding:14px;border:1px solid #3a3a42;border-radius:14px;background:#26262b}
+.cl-stats dt{font-size:28px;line-height:1.1;font-weight:800;color:#b9a8ff}
+.cl-stats dd{margin:4px 0 0;font-size:14px;color:#d0d0d6}
+.cl-note{font-size:14px;color:#c9c6dc}
+.cl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cl-card{position:relative;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#26262b;border:1px solid #3a3a42;color:inherit;text-decoration:none;transition:transform .25s,box-shadow .25s,border-color .25s}
+.cl-card:hover{transform:translateY(-4px);border-color:#7c5cff;box-shadow:0 22px 40px -24px rgba(124,92,255,.7)}
+.cl-shot{display:block;aspect-ratio:16/10;overflow:hidden;background:#f6f4fc}
+.cl-shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .5s}
+.cl-card:hover .cl-shot img{transform:scale(1.04)}
+.cl-card-t{display:flex;flex-direction:column;gap:4px;padding:14px 16px 16px}
+.cl-card-t strong{font-size:16px;color:#fff}
+.cl-card-t span{font-size:14px;line-height:1.5;color:#c9c6dc}
+.cl-ds{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.3fr);gap:20px}
+.cl-ds-block{padding:20px;border-radius:16px;background:#26262b;border:1px solid #3a3a42;min-width:0}
+.cl-ds-block h5{margin:0 0 12px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#b9a8ff}
+.cl-ds-block h5:not(:first-child){margin-top:18px}
+.cl-sw{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cl-sw li{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:10px;align-items:center;font-size:13px;line-height:1.35}
+.cl-sw li span{grid-row:span 3;width:36px;height:36px;border-radius:10px;background:var(--c);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.cl-sw b{color:#fff}
+.cl-sw code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#d0d0d6;font-size:12px}
+.cl-sw i{font-style:normal;color:#a9a6bd;font-size:12px}
+.cl-type-a,.cl-type-b{margin:0 0 10px;font-size:26px;line-height:1.2;color:#fff;font-weight:700}
+.cl-type-a{font-family:Poppins,'Inter',sans-serif;letter-spacing:-.02em}
+.cl-type-b{font-family:Inter,sans-serif;font-weight:500}
+.cl-type-a span,.cl-type-b span{display:block;margin-top:2px;font-family:Inter,sans-serif;font-size:13px;font-weight:400;letter-spacing:0;color:#a9a6bd}
+.cl-radius{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.cl-radius li{display:grid;place-items:center;width:52px;height:52px;border:2px solid #7c5cff;border-radius:var(--r);font-weight:700;color:#fff;font-size:14px;line-height:1;text-align:center}
+.cl-radius i{display:block;font-style:normal;font-size:10px;font-weight:500;color:#a9a6bd;margin-top:-10px}
+.nvx{font-family:Inter,sans-serif;background:#f6f4fc;border-radius:14px;padding:16px;color:#161430}
+.nvx-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px}
+.nvx-btn{min-height:36px;padding:0 16px;border-radius:13px;border:1.5px solid transparent;background:#5326ec;color:#fff;font:600 13.5px Inter,sans-serif;cursor:pointer;box-shadow:0 14px 28px -12px rgba(83,38,236,.75);transition:transform .18s cubic-bezier(.4,0,.2,1),background .18s}
+.nvx-btn:hover{background:#451fce;transform:translateY(-1px)}
+.nvx-btn--out{background:#fff;color:#161430;border-color:#eceaf5;box-shadow:none}
+.nvx-btn--out:hover{background:#ece8fc;color:#5326ec}
+.nvx-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:30px;background:#e3f6ec;color:#0f7a48;font-size:11px;font-weight:700;letter-spacing:.04em}
+.nvx-dot{position:relative;width:6px;height:6px;border-radius:50%;background:#19b36b}
+.nvx-dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:#19b36b;animation:clPing 1.6s ease-out infinite}
+.nvx-ai{padding:4px 10px;border-radius:8px;background:#ece8fc;color:#4b27d6;font-size:11px;font-weight:700;letter-spacing:.04em}
+.nvx-card{background:#fff;border:1px solid #eceaf5;border-radius:20px;padding:16px;box-shadow:0 9px 25px -13px rgba(40,30,110,.28);transition:transform .2s,box-shadow .2s}
+.nvx-card:hover{transform:translateY(-4px);box-shadow:0 32px 64px -32px rgba(40,30,110,.42)}
+.nvx-q{margin:0 0 12px;font-family:Poppins,Inter,sans-serif;font-weight:700;font-size:16px;line-height:1.35;letter-spacing:-.01em}
+.nvx-pos{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:#5b5970}
+.nvx-pos b{display:block;font-size:13px;color:#5326ec}
+.nvx-r{text-align:right}
+.nvx-r b{color:#c2611a}
+.nvx-bar{height:8px;border-radius:99px;background:#f0832c;overflow:hidden;margin:8px 0}
+.nvx-bar span{display:block;height:100%;width:var(--w);background:linear-gradient(90deg,#5326ec,#3b7df4);border-radius:99px;transform-origin:left;animation:clGrow 1.2s cubic-bezier(.4,0,.2,1) both}
+@keyframes clGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.nvx-shift{margin:0;font-size:12px;font-weight:600;color:#0f7a48}
+.cl-tl{--g:#7c5cff;margin-left:0;max-width:100%}
+.cl-tl .tl-n{background:#7c5cff;color:#fff}
+.cl-proof{display:flex;flex-direction:column;gap:16px}
+.cl-proof-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cl-proof-list li{padding:16px;border-radius:14px;background:#26262b;border:1px solid #3a3a42;font-size:14px;line-height:1.5;color:#d0d0d6}
+.cl-proof-list b{display:block;margin-bottom:4px;font-size:16px;color:#fff}
+.cl-roles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.cl-role{padding:20px 24px;border-radius:16px;border:1px solid #3a3a42;background:#26262b}
+.cl-role--me{border-color:#7c5cff;background:linear-gradient(160deg,rgba(124,92,255,.16),rgba(38,38,43,1) 60%)}
+.cl-role h5{margin:0 0 10px;font-size:18px;color:#fff}
+.cl-role ul{margin:0;padding-left:20px;line-height:1.8;color:#d6d6dc}
+.cl-role li::marker{color:#b9a8ff}
+@container cs (max-width:1100px){.cl-ds{grid-template-columns:repeat(2,minmax(0,1fr))}.cl-ds-ui{grid-column:1/-1}.cl-proof-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container cs (max-width:860px){.cl-feature{grid-template-columns:minmax(0,1fr)}.cl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container cs (max-width:600px){.cl-grid,.cl-ds,.cl-roles,.cl-proof-list{grid-template-columns:minmax(0,1fr)}.cl-lead{font-size:16px}.cl-stats dt{font-size:22px}.cl-btn{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.cl-ping::after,.nvx-dot::after,.nvx-bar span{animation:none}.cl-card,.cl-hero img,.cl-shot img{transition:none}}
+.cl-role ul{list-style:disc!important}.cl-role li{display:list-item}.cl-role h5{font-weight:700}.cl-proof-list b,.cl-card-t strong{font-weight:700}
+/* GPT ideation block */
+.cl-gpt{display:flex;flex-direction:column;gap:12px}
+.cl-stats--gpt{margin:0}
+.cl-docs{border:1px solid #3a3a42;border-radius:14px;background:#26262b}
+.cl-docs summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:0 18px;font-weight:700;color:#e4e1ff}
+.cl-docs summary::-webkit-details-marker{display:none}
+.cl-docs summary::after{content:"+";font-size:22px;line-height:1;color:#b9a8ff;transition:transform .2s}
+.cl-docs[open] summary::after{transform:rotate(45deg)}
+.cl-docs ul{list-style:none;margin:0;padding:4px 18px 18px;display:flex;flex-wrap:wrap;gap:8px}
+.cl-docs li{padding:6px 12px;border-radius:10px;background:#1e1e1e;border:1px solid #3a3a42;font-size:13.5px;color:#d6d6dc}
+.cl-art{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.cl-fig{margin:0;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#26262b;border:1px solid #3a3a42;transition:border-color .25s,box-shadow .25s,transform .25s}
+.cl-fig:hover{border-color:#7c5cff;box-shadow:0 22px 40px -24px rgba(124,92,255,.7);transform:translateY(-3px)}
+.cl-fig--wide{grid-column:1/-1}
+.cl-fig a{display:block;background:#fff}
+.cl-fig img{display:block;width:100%;height:auto}
+.cl-fig figcaption{display:flex;flex-direction:column;gap:4px;padding:14px 16px 16px;font-size:14px;line-height:1.5;color:#c9c6dc}
+.cl-fig figcaption strong{font-size:16px;color:#fff;font-weight:700}
+.cl-bridge{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0;padding:14px 18px;border-radius:14px;background:linear-gradient(90deg,rgba(124,92,255,.18),rgba(38,38,43,.6));border:1px solid #4a3f8f;font-weight:700;color:#fff}
+.cl-bridge svg{width:20px;height:20px;color:#b9a8ff;flex:none}
+@container cs (max-width:600px){.cl-art{grid-template-columns:minmax(0,1fr)}.cl-bridge{flex-direction:column;align-items:flex-start}.cl-bridge svg{transform:rotate(90deg)}}
+/* evolution story */
+.cl-evo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;counter-reset:none}
+.cl-evo li{position:relative;display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:14px;background:#26262b;border:1px solid #3a3a42;font-weight:700;font-size:15px;line-height:1.3;color:#fff}
+.cl-evo li span{flex:none;display:grid;place-items:center;min-width:34px;height:34px;padding:0 6px;border-radius:10px;background:#3a2f7a;color:#d6cbff;font-size:13px}
+.cl-evo li:nth-child(2) span{background:#5a3b16;color:#ffc58f}
+.cl-evo li:nth-child(3){border-color:#7c5cff}
+.cl-evo li:nth-child(3) span{background:#7c5cff;color:#fff}
+.cl-quote{margin:0;padding:20px 24px;border-left:4px solid #f0832c;border-radius:0 14px 14px 0;background:#2a2622}
+.cl-quote p{margin:0;font-size:18px;line-height:1.6;color:#f2ede6}
+.cl-quote strong{color:#ffc58f}
+.cl-learn{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cl-learn li{padding:16px;border-radius:14px;background:#26262b;border:1px solid #3a3a42;font-size:14.5px;line-height:1.55;color:#d0d0d6}
+.cl-learn b{display:block;margin-bottom:4px;font-size:16px;color:#fff}
+.cl-principle{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0;padding:16px 20px;border-radius:14px;background:linear-gradient(90deg,#5326ec,#7c5cff);color:#fff;font-size:19px;font-weight:700;line-height:1.4}
+.cl-principle span{padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.18);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.cl-art--one{grid-template-columns:minmax(0,1fr)}
+@container cs (max-width:860px){.cl-evo{grid-template-columns:repeat(2,minmax(0,1fr))}.cl-learn{grid-template-columns:minmax(0,1fr)}}
+@container cs (max-width:600px){.cl-quote p{font-size:16px}.cl-principle{font-size:17px}}
+/* entry flow stepper */
+.ef{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:32px;align-items:start;padding:24px;border-radius:20px;background:radial-gradient(120% 90% at 80% 0%,#2a1d6e 0%,#141026 55%,#0d0b1c 100%);border:1px solid #34315a}
+.ef-phone{position:relative;border-radius:36px;padding:8px;background:#0b0a14;box-shadow:0 0 0 1px #3a3560,0 30px 60px -30px rgba(83,38,236,.7)}
+.ef-phone img{display:block;width:100%;height:auto;border-radius:28px;animation:efIn .35s ease}
+@keyframes efIn{from{opacity:.2;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ef-side{display:flex;flex-direction:column;gap:14px;min-width:0}
+.ef-rail{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.cs .ef-step,.ef-step{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:8px 10px;border-radius:12px;border:1px solid transparent;background:rgba(255,255,255,.04);color:#d6d3ea;font:600 13.5px/1.3 Inter,sans-serif;text-align:left;cursor:pointer;transition:background .2s,border-color .2s}
+.ef-step span{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1.5px solid #6f68a6;font-size:12px}
+.ef-step:hover{background:rgba(124,92,255,.14)}
+.ef-step.done span{border-color:#7c5cff;color:#b9a8ff}
+.ef-step.on{background:rgba(124,92,255,.22);border-color:#7c5cff;color:#fff}
+.ef-step.on span{background:#7c5cff;border-color:#7c5cff;color:#fff}
+.ef-note{padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid #3a3560;color:#d6d3ea;line-height:1.6}
+.ef-note h5{margin:2px 0 8px;font-size:20px;color:#fff}
+.ef-note p{margin:0 0 8px}
+.ef-eyebrow{margin:0!important;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#b9a8ff}
+.ef-goal b{color:#fff}
+.ef-thought{margin:12px 0 0!important;padding-top:12px;border-top:1px solid #3a3560;font-weight:700;color:#fff}
+.ef-thought span{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#a9a6bd}
+.ef-nav{display:flex;align-items:center;gap:12px}
+.cs .ef-btn,.ef-btn{min-height:44px;padding:0 18px;border-radius:12px;border:1px solid #4a4580;background:transparent;color:#e4e1ff;font:600 14px Inter,sans-serif;cursor:pointer}
+.ef-btn:disabled{opacity:.4;cursor:default}
+.ef-btn--pri{background:#5326ec;border-color:#5326ec;color:#fff}
+.ef-btn--pri:hover{background:#6a3df3}
+.ef-count{font-size:14px;color:#a9a6bd;font-variant-numeric:tabular-nums}
+.ef-tip{margin:0;font-size:13.5px;color:#a9a6bd}
+.ef-tip b{color:#d6cbff}
+@container cs (max-width:900px){.ef-rail{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container cs (max-width:640px){
+  .ef{grid-template-columns:minmax(0,1fr);padding:16px;gap:16px}
+  .ef-phone{max-width:260px;margin:0 auto;border-radius:30px}
+  .ef-phone img{border-radius:23px}
+  .ef-side{display:contents}
+  .ef-rail{display:flex;overflow-x:auto;gap:8px;padding-bottom:4px;scrollbar-width:none;order:-1}
+  .ef-rail::-webkit-scrollbar{display:none}
+  .ef-rail li{flex:0 0 auto}
+  .ef-step{white-space:nowrap}
+  .ef-nav{justify-content:space-between}
+}
+@media (prefers-reduced-motion:reduce){.ef-phone img{animation:none}}
+.ef-note h5{font-weight:700}
+.ef-live{align-self:flex-start}@container cs (max-width:640px){.ef-live{width:100%;justify-content:center}}
+.nv-live{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;width:100%;padding:0 8px}
+.nv-live .cl-btn{text-decoration:none}
+.nv-live-2{background:transparent!important;border:1.5px solid #7c5cff;box-shadow:none!important;color:#d6cbff!important}
+.nv-live-2:hover{background:rgba(124,92,255,.15)!important}
+.nv-live-note{font-size:14px;color:#c7b8ff}
+@container cs (max-width:600px){.nv-live .cl-btn{width:100%;justify-content:center}}
+.cl .ds-live{align-self:flex-start;text-decoration:none}@container cs (max-width:600px){.cl .ds-live{width:100%;justify-content:center}}
+
 /* ---------- Links into the CV ---------- */
 .side-cv{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;min-height:44px;padding:10px 18px;margin-top:8px;color:var(--black);background:var(--teal);font-weight:700;font-size:clamp(14px,1vw,18px);text-transform:uppercase;text-decoration:none;border-radius:10px}
 .side-cv svg{width:20px;height:20px}
@@ -1130,7 +1311,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
       </div>
     </div>
     <div class="side-in" id="side-in">
-      <nav class="nav" aria-label="Portfolio sections"><ul><li><a href="#audit" data-nav="audit">Audit platform</a></li><li><a href="#research" data-nav="research">Personal research</a></li><li><a href="#ai" data-nav="ai">AI platform</a></li><li><a href="#blockchain" data-nav="blockchain">Blockchain platform</a></li><li><a href="#website" data-nav="website">Website</a></li><li><a href="#apps" data-nav="apps">Apps</a></li></ul><ul><li><a href="#logo" data-nav="logo">Logo</a></li><li><a href="#branding" data-nav="branding">Branding</a></li><li><a href="#videos" data-nav="videos">Short videos</a></li><li><a href="#design-system" data-nav="design-system">Build design system</a></li></ul></nav>
+      <nav class="nav" aria-label="Portfolio sections"><ul><li><a href="#audit" data-nav="audit">Audit platform</a></li><li><a href="#research" data-nav="research">Personal research</a></li><li><a href="#ai" data-nav="ai">AI platform</a></li><li><a href="#blockchain" data-nav="blockchain">Blockchain platform</a></li><li><a href="#website" data-nav="website">Website</a></li><li><a href="#apps" data-nav="apps">Apps</a></li><li><a href="#claude-design" data-nav="claude-design">AI design &amp; code</a></li></ul><ul><li><a href="#logo" data-nav="logo">Logo</a></li><li><a href="#branding" data-nav="branding">Branding</a></li><li><a href="#videos" data-nav="videos">Short videos</a></li><li><a href="#design-system" data-nav="design-system">Build design system</a></li></ul></nav>
       <a class="side-cv" href="#cv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>View my CV</a>
     </div>
   </aside>
@@ -1753,6 +1934,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 </div>
 <img alt="Neuraverse Knowledge Network logo" class="fig fig-l nv-brand relative shrink-0" decoding="async" height="69" loading="lazy" src="research-1.webp" style="--nw:255px;--nwn:255;aspect-ratio:255/69;width:255px;" width="255"/>
 </div>
+<div class="nv-live"><a class="cl-btn" href="https://claude.ai/artifact/6g5EkBmqP8BQthHQAMXN3t" target="_blank" rel="noopener">Open live prototype <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="cl-btn nv-live-2" href="https://claude.ai/artifact/QM2yuSaWCVmXMf3SaPUmKM" target="_blank" rel="noopener">Open live entry flow <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><span class="nv-live-note">Both are clickable prototypes built in Claude Design.</span></div>
 <div class="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-center not-italic px-[8px] relative shrink-0 text-[color:var(--white,white)] w-full">
 <p class="font-bold leading-[32px] relative shrink-0 text-[20px] w-full">
                   01. PROJECT OVERVIEW
@@ -2384,6 +2566,102 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
       <h2 class="sr">Build design system — iVA</h2>
       <div class="cs"><div class="cs-col cs-top"><div class="cs-col"><h3 class="cs-h">Variables Light/Dark mode switch</h3><img class="fig fig-l" src="designsystem-1.webp" width="1302" height="1050" style="--nw:1302px;--nwn:1302;aspect-ratio:1302/1050" loading="lazy" decoding="async" alt=""><h3 class="cs-h">Variables Color, padding, Gap....</h3><div class="cs-col"><div class="cs-row" style="--gap:72px"><div class="cs-cell tall" style="flex:386 1 0"><img class="fig fig-l" src="designsystem-2.webp" width="386" height="932" style="--nw:386px;--nwn:386;aspect-ratio:386/932" loading="lazy" decoding="async" alt=""></div><div class="cs-cell tall" style="flex:386 1 0"><img class="fig fig-l" src="designsystem-3.webp" width="386" height="676" style="--nw:386px;--nwn:386;aspect-ratio:386/676" loading="lazy" decoding="async" alt=""></div><div class="cs-cell tall" style="flex:386 1 0"><img class="fig fig-l" src="designsystem-4.webp" width="386" height="597" style="--nw:386px;--nwn:386;aspect-ratio:386/597" loading="lazy" decoding="async" alt=""></div></div></div><h3 class="cs-h">Variables Color, padding, Gap....</h3><img class="fig fig-l" src="designsystem-5.webp" width="1302" height="872" style="--nw:1302px;--nwn:1302;aspect-ratio:1302/872" loading="lazy" decoding="async" alt=""></div></div></div>
     </section>
+    <section class="view" id="v-claude-design" data-nav="claude-design" aria-label="Designing with Claude — AI-assisted design & code" hidden>
+      <h2 class="sr">Designing with Claude — AI-assisted design & code</h2>
+      <div class="cs"><div class="cs-col cs-top cs-article cl" style="--dot:#7c5cff">
+<h3 class="cs-dot cs-title">Designing with Claude: AI-assisted design &amp; code</h3>
+<p class="cl-lead">I use Claude as a design partner across the whole process: exploring concepts, building a design system, generating interactive UI code and shipping responsive pages. I set the direction and make every design decision; Claude speeds up production and iteration.</p>
+<ul class="cl-chips" aria-label="Tools">
+<li>Claude Design</li><li>Claude Code</li><li>Figma</li><li>HTML · CSS · JavaScript</li><li>Prompt-driven iteration</li>
+</ul>
+<div class="cl-cta">
+<a class="cl-btn" href="https://claude.ai/artifact/6g5EkBmqP8BQthHQAMXN3t" target="_blank" rel="noopener">Open live prototype <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+<a class="cl-link" href="#research">Read the Neuraverse case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></a>
+</div>
+
+<h4 class="cs-h4">01. Neuraverse: interactive prototype (Claude Design)</h4>
+<div class="cl-feature">
+<a class="cl-hero" href="https://claude.ai/artifact/6g5EkBmqP8BQthHQAMXN3t" target="_blank" rel="noopener" aria-label="Open the Neuraverse live prototype">
+<img src="nv-hero.webp" width="1116" height="791" loading="lazy" decoding="async" alt="Neuraverse knowledge network: a glowing globe connecting topics such as Health, Technology, Education and Policy">
+<span class="cl-live"><span class="cl-ping" aria-hidden="true"></span>Live · clickable</span>
+</a>
+<div class="cl-feature-t">
+<p>A living knowledge network where people, conversations and evidence connect. I designed the product end-to-end and built it as a working, clickable prototype in Claude Design, so stakeholders can try real flows instead of reading static screens.</p>
+<dl class="cl-stats">
+<div><dt>15+</dt><dd>connected screens</dd></div>
+<div><dt>1</dt><dd>shared design system</dd></div>
+<div><dt>2</dt><dd>themes, light &amp; dark</dd></div>
+</dl>
+<p class="cl-note">Try it: switch pages from the menu, open a debate, follow an expert, explore the knowledge map.</p>
+</div>
+</div>
+
+<div class="cl-grid">
+<a class="cl-card" href="https://claude.ai/artifact/6g5EkBmqP8BQthHQAMXN3t" target="_blank" rel="noopener"><span class="cl-shot"><img src="nv-conversations.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Conversations feed screen"></span><span class="cl-card-t"><strong>Conversations</strong><span>Trending questions, perspectives and live knowledge shifts.</span></span></a>
+<a class="cl-card" href="https://claude.ai/artifact/6g5EkBmqP8BQthHQAMXN3t" target="_blank" rel="noopener"><span class="cl-shot"><img src="nv-debate-live.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Live debate screen: a live opportunity on whether biodiversity should be a primary climate metric"></span><span class="cl-card-t"><strong>Live debate</strong><span>AI spots growing disagreement and suggests going live to work it through together.</span></span></a>
+<a class="cl-card" href="https://claude.ai/artifact/6g5EkBmqP8BQthHQAMXN3t" target="_blank" rel="noopener"><span class="cl-shot"><img src="nv-experts.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Experts directory screen"></span><span class="cl-card-t"><strong>Experts</strong><span>People shaping the conversation, with trust signals.</span></span></a>
+<a class="cl-card" href="https://claude.ai/artifact/6g5EkBmqP8BQthHQAMXN3t" target="_blank" rel="noopener"><span class="cl-shot"><img src="nv-expert.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Expert profile screen"></span><span class="cl-card-t"><strong>Expert profile</strong><span>Recognised expertise, impact and contributions.</span></span></a>
+<a class="cl-card" href="https://claude.ai/artifact/6g5EkBmqP8BQthHQAMXN3t" target="_blank" rel="noopener"><span class="cl-shot"><img src="nv-knowledge-map.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Knowledge map screen"></span><span class="cl-card-t"><strong>Knowledge map</strong><span>An interactive graph of domains, experts and gaps.</span></span></a>
+<a class="cl-card" href="https://claude.ai/artifact/6g5EkBmqP8BQthHQAMXN3t" target="_blank" rel="noopener"><span class="cl-shot"><img src="nv-insights.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Insights screen"></span><span class="cl-card-t"><strong>Insights</strong><span>Consensus shifts and contradictions, traced to evidence.</span></span></a>
+</div>
+
+<h4 class="cs-h4">02. Mobile entry flow, prototyped in Claude Design</h4><p class="cs-p">A 9-step mobile flow showing how someone arrives from a social reel and moves to a Story, a conversation with N, shared perspectives and a daily brief. Pick a step to preview it here, or open the live flow and tap through it yourself.</p><div class="ef" data-ef><div class="ef-phone"><img src="nv-flow-1.webp" width="520" height="1125" decoding="async" loading="lazy" alt="Entry / Social screen" data-i="0"><img src="nv-flow-2.webp" width="520" height="1125" decoding="async" loading="lazy" alt="Story + Listen screen" data-i="1" hidden><img src="nv-flow-3.webp" width="520" height="1125" decoding="async" loading="lazy" alt="Conversation · Explore screen" data-i="2" hidden><img src="nv-flow-4.webp" width="520" height="1125" decoding="async" loading="lazy" alt="Conversation · Personal relevance screen" data-i="3" hidden><img src="nv-flow-5.webp" width="520" height="1125" decoding="async" loading="lazy" alt="Suggest perspectives screen" data-i="4" hidden><img src="nv-flow-6.webp" width="520" height="1125" decoding="async" loading="lazy" alt="Select &amp; review perspectives screen" data-i="5" hidden><img src="nv-flow-7.webp" width="520" height="1125" decoding="async" loading="lazy" alt="Publish perspectives screen" data-i="6" hidden><img src="nv-flow-8.webp" width="520" height="1125" decoding="async" loading="lazy" alt="Published perspectives screen" data-i="7" hidden><img src="nv-flow-9.webp" width="520" height="1125" decoding="async" loading="lazy" alt="Return / Daily brief screen" data-i="8" hidden></div><div class="ef-side"><ol class="ef-rail" aria-label="Flow steps"><li><button type="button" class="ef-step on" data-i="0" aria-pressed="true"><span>1</span>Entry / Social</button></li><li><button type="button" class="ef-step" data-i="1" aria-pressed="false"><span>2</span>Story + Listen</button></li><li><button type="button" class="ef-step" data-i="2" aria-pressed="false"><span>3</span>Conversation · Explore</button></li><li><button type="button" class="ef-step" data-i="3" aria-pressed="false"><span>4</span>Conversation · Personal relevance</button></li><li><button type="button" class="ef-step" data-i="4" aria-pressed="false"><span>5</span>Suggest perspectives</button></li><li><button type="button" class="ef-step" data-i="5" aria-pressed="false"><span>6</span>Select &amp; review perspectives</button></li><li><button type="button" class="ef-step" data-i="6" aria-pressed="false"><span>7</span>Publish perspectives</button></li><li><button type="button" class="ef-step" data-i="7" aria-pressed="false"><span>8</span>Published perspectives</button></li><li><button type="button" class="ef-step" data-i="8" aria-pressed="false"><span>9</span>Return / Daily brief</button></li></ol><div class="ef-note" data-i="0"><p class="ef-eyebrow">Step 1 of 9</p><h5>Entry / Social</h5><p class="ef-goal"><b>Goal:</b> Create curiosity and bring users into a specific Story.</p><p>Users discover an interesting change through social media, search, a shared link, or Neuraverse itself. Selecting the content takes them directly to the relevant Story, rather than a generic homepage.</p><p class="ef-thought"><span>User thought</span>“I want to understand this.”</p></div><div class="ef-note" data-i="1" hidden><p class="ef-eyebrow">Step 2 of 9</p><h5>Story + Listen</h5><p class="ef-goal"><b>Goal:</b> Deliver immediate value before asking users to interact.</p><p>Users read or listen to the Story to understand what has changed, why it matters, and the key points. The Story provides context, supporting evidence, and related information.</p><p>Users can continue reading, listen to the audio, or ask N a question without leaving the Story.</p><p class="ef-thought"><span>User thought</span>“Now I understand what happened.”</p></div><div class="ef-note" data-i="2" hidden><p class="ef-eyebrow">Step 3 of 9</p><h5>Conversation · Explore</h5><p class="ef-goal"><b>Goal:</b> Help users understand the Story more deeply.</p><p>Users ask N questions, explore implications, or clarify something they do not understand. N responds in the context of the current Story and its available evidence.</p><p>The conversation remains optional. Users can continue reading or listening without being forced to chat.</p><p class="ef-thought"><span>User thought</span>“I understand this better now.”</p></div><div class="ef-note" data-i="3" hidden><p class="ef-eyebrow">Step 4 of 9</p><h5>Conversation · Personal relevance</h5><p class="ef-goal"><b>Goal:</b> Connect the Story to the user’s situation.</p><p>As users share their thoughts, work, plans, or experiences, N uses the available conversation context to make its explanations more relevant. Users can explore how the topic relates to their circumstances and what they might consider next.</p><p>N should demonstrate understanding through useful responses, not expose an internal profiling process.</p><p class="ef-thought"><span>User thought</span>“N understands why this matters to me.”</p></div><div class="ef-note" data-i="4" hidden><p class="ef-eyebrow">Step 5 of 9</p><h5>Suggest perspectives</h5><p class="ef-goal"><b>Goal:</b> Identify potentially valuable insights without interrupting the conversation.</p><p>After a meaningful conversation, N may identify perspectives worth preserving or sharing with the community. These could include real-world experiences, key insights, open questions, or observations that add value to the wider discussion.</p><p>N presents suggestions for the user to review. Nothing is published automatically, and users are not required to contribute.</p><p>When: only after the user has shared something of their own, the conversation has some depth (3+ messages), and there’s a natural pause. “Not now” keeps N quiet until something new is shared.</p><p class="ef-thought"><span>User thought</span>“This experience or insight might help someone else.”</p></div><div class="ef-note" data-i="5" hidden><p class="ef-eyebrow">Step 6 of 9</p><h5>Select &amp; review perspectives</h5><p class="ef-goal"><b>Goal:</b> Give users full control over what they contribute.</p><p>Users choose which suggested perspectives to keep, remove, or edit. N may help structure and clarify the wording while preserving the user’s intended meaning.</p><p>For each selected perspective, users decide whether it should remain private or be published to the Neuraverse community.</p><p class="ef-thought"><span>User thought</span>“I decide what I want to share.”</p></div><div class="ef-note" data-i="6" hidden><p class="ef-eyebrow">Step 7 of 9</p><h5>Publish perspectives</h5><p class="ef-goal"><b>Goal:</b> Make community contribution explicit and trustworthy.</p><p>If users choose to publish, they sign in or create an account when necessary, review their selected perspectives, and explicitly confirm publication.</p><p>Private sharing with N does not require an account. Community publishing requires authentication and clear user approval.</p><p class="ef-thought"><span>User thought</span>“I know what will be shared and who can see it.”</p></div><div class="ef-note" data-i="7" hidden><p class="ef-eyebrow">Step 8 of 9</p><h5>Published perspectives</h5><p class="ef-goal"><b>Goal:</b> Confirm the outcome and show the value of contributing.</p><p>Neuraverse confirms which perspectives have been published and provides a way to revisit them. Users can return to the original Story, continue their conversation with N, or explore related perspectives from other people.</p><p>The interface acknowledges the contribution without making social engagement or publishing the primary goal.</p><p class="ef-thought"><span>User thought</span>“My contribution is now part of the shared knowledge.”</p></div><div class="ef-note" data-i="8" hidden><p class="ef-eyebrow">Step 9 of 9</p><h5>Return / Daily brief</h5><p class="ef-goal"><b>Goal:</b> Give users a relevant reason to return.</p><p>When users return, Neuraverse presents a personalized brief based on relevant developments, their interests, and previous engagement. It can surface new Stories, related perspectives, and updates worth exploring.</p><p>The experience should help users continue where they left off without requiring them to navigate a complex dashboard.</p><p class="ef-thought"><span>User thought</span>“Here is something new that matters to me.”</p></div><div class="ef-nav"><button type="button" class="ef-btn" data-d="-1" disabled>← Back</button><span class="ef-count">1 / 9</span><button type="button" class="ef-btn ef-btn--pri" data-d="1">Next →</button></div><a class="cl-btn ef-live" href="https://claude.ai/artifact/QM2yuSaWCVmXMf3SaPUmKM" target="_blank" rel="noopener">Open live entry flow <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></div><script>(function(){var r=document.querySelector("[data-ef]");if(!r)return;var c=0,n=9;function go(i){c=(i+n)%n;r.querySelectorAll(".ef-phone img,.ef-note").forEach(function(e){e.hidden=+e.dataset.i!==c});r.querySelectorAll(".ef-step").forEach(function(b){var on=+b.dataset.i===c;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);b.classList.toggle("done",+b.dataset.i<c);if(on&&b.parentNode.parentNode.scrollWidth>b.parentNode.parentNode.clientWidth)b.parentNode.parentNode.scrollTo({left:b.offsetLeft-12,behavior:"smooth"})});r.querySelector(".ef-count").textContent=(c+1)+" / "+n;r.querySelector("[data-d=\"-1\"]").disabled=c===0;r.querySelector("[data-d=\"1\"]").textContent=c===n-1?"Restart ↺":"Next →";}r.addEventListener("click",function(e){var s=e.target.closest(".ef-step");if(s){go(+s.dataset.i);return}var d=e.target.closest("[data-d]");if(d)go(c===n-1&&+d.dataset.d===1?0:c+ +d.dataset.d)});})();</script><h4 class="cs-h4">03. Design system, built with Claude</h4>
+<p class="cs-p">Created with Claude Design and packaged as a reusable skill, so every new screen follows the same tokens and components. The samples below are live code, not images.</p>
+<div class="cl-ds">
+<section class="cl-ds-block" aria-label="Colour tokens">
+<h5>Colour</h5>
+<ul class="cl-sw">
+<li style="--c:#5326ec"><span></span><b>Indigo</b><code>#5326EC</code><i>Primary action</i></li>
+<li style="--c:#7c5cff"><span></span><b>Violet</b><code>#7C5CFF</code><i>Accent · focus</i></li>
+<li style="--c:#f6f4fc"><span></span><b>Lilac</b><code>#F6F4FC</code><i>App canvas</i></li>
+<li style="--c:#070518"><span></span><b>Cosmic</b><code>#070518</code><i>Dark hero</i></li>
+<li style="--c:#3b7df4"><span></span><b>Agree</b><code>#3B7DF4</code><i>Data</i></li>
+<li style="--c:#f0832c"><span></span><b>Disagree</b><code>#F0832C</code><i>Data</i></li>
+<li style="--c:#19b36b"><span></span><b>Live shift</b><code>#19B36B</code><i>Data</i></li>
+<li style="--c:#161430"><span></span><b>Ink</b><code>#161430</code><i>Text</i></li>
+</ul>
+</section>
+<section class="cl-ds-block" aria-label="Typography">
+<h5>Type</h5>
+<p class="cl-type-a">Poppins<span>Headings &amp; numbers · 600–800</span></p>
+<p class="cl-type-b">Inter<span>Reading &amp; UI · 400–600</span></p>
+<h5>Radius</h5>
+<ul class="cl-radius">
+<li style="--r:8px">8<i>chip</i></li><li style="--r:11px">11<i>tile</i></li><li style="--r:13px">13<i>control</i></li><li style="--r:20px">20<i>card</i></li><li style="--r:26px">26<i>panel</i></li>
+</ul>
+</section>
+<section class="cl-ds-block cl-ds-ui" aria-label="Components">
+<h5>Components</h5>
+<div class="nvx">
+<div class="nvx-row"><button type="button" class="nvx-btn">Follow</button><button type="button" class="nvx-btn nvx-btn--out">Share</button><span class="nvx-pill"><span class="nvx-dot"></span>LIVE DEBATE</span><span class="nvx-ai">✦ AI GENERATED</span></div>
+<div class="nvx-card">
+<p class="nvx-q">Should biodiversity be a primary climate metric?</p>
+<div class="nvx-pos"><span><b>Support</b> 34 people</span><span class="nvx-r"><b>Not necessarily</b> 21 people</span></div>
+<div class="nvx-bar" role="img" aria-label="Consensus: 62 percent support, 38 percent not necessarily"><span style="--w:62%"></span></div>
+<p class="nvx-shift">↑ 3 participants moved to Support today</p>
+</div>
+</div>
+</section>
+</div>
+
+<a class="cl-btn nv-live-2 ds-live" href="https://claude.ai/artifact/EhdibtJt1G2HZQ96QfjfA7" target="_blank" rel="noopener">Open the design system <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><h4 class="cs-h4">04. How I work with Claude</h4>
+<div class="tl tl-work cl-tl"><ol class="tl-list">
+<li class="tl-step"><span class="tl-n">1</span><div class="tl-body"><h4 class="tl-t">Brief &amp; research</h4><p class="tl-desc">I define the problem, users and goals. Claude helps me summarise research, map user needs and compare approaches.</p></div></li>
+<li class="tl-step"><span class="tl-n">2</span><div class="tl-body"><h4 class="tl-t">Structure in Figma</h4><p class="tl-desc">I shape the information architecture, user flows and key layouts myself, so the product logic stays in my hands.</p></div></li>
+<li class="tl-step"><span class="tl-n">3</span><div class="tl-body"><h4 class="tl-t">Design system in Claude Design</h4><p class="tl-desc">Tokens, components, voice and motion rules, documented once and reused on every screen.</p></div></li>
+<li class="tl-step"><span class="tl-n">4</span><div class="tl-body"><h4 class="tl-t">Interactive prototype</h4><p class="tl-desc">Screens become a clickable prototype with real states, so stakeholders test flows instead of imagining them.</p></div></li>
+<li class="tl-step"><span class="tl-n">5</span><div class="tl-body"><h4 class="tl-t">Build with Claude Code</h4><p class="tl-desc">Designs are turned into responsive HTML/CSS/JS, then checked at phone, tablet and desktop sizes.</p></div></li>
+<li class="tl-step"><span class="tl-n">6</span><div class="tl-body"><h4 class="tl-t">Review &amp; refine</h4><p class="tl-desc">I review every detail, from spacing and contrast to wording, and iterate with comments until it meets the bar.</p></div></li>
+</ol></div>
+
+<h4 class="cs-h4">05. My role and Claude's role</h4>
+<div class="cl-roles">
+<section class="cl-role cl-role--me"><h5>Me, the designer</h5><ul><li>Problem framing and product thinking</li><li>Information architecture and user flows</li><li>Visual direction and design system rules</li><li>Every design decision and final quality review</li></ul></section>
+<section class="cl-role"><h5>Claude, the accelerator</h5><ul><li>Research summaries and idea exploration</li><li>Turning designs into working code</li><li>Generating variants and states quickly</li><li>Documentation and consistency checks</li></ul></section>
+</div>
+</div>
+</div>
+    </section>
   </main>
 </div>
 
@@ -2399,7 +2677,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
   const links = [...document.querySelectorAll('.nav a')];
   const topBtn = document.getElementById('top');
   const word = document.getElementById('word');
-  const titles = {"audit": "Audit platform — Levvia (Deloitte)", "audit-streamworks": "Audit platform — Streamworks Tech", "research": "Personal research — Neuraverse", "ai": "AI platform — Ayita and PAMOLA", "blockchain": "Blockchain platform — X-DGT and Plaza", "website": "Website projects", "apps": "App projects", "logo": "Logo design", "branding": "Branding", "videos": "Short videos", "design-system": "Build design system — iVA"};
+  const titles = {"audit": "Audit platform — Levvia (Deloitte)", "audit-streamworks": "Audit platform — Streamworks Tech", "research": "Personal research — Neuraverse", "ai": "AI platform — Ayita and PAMOLA", "blockchain": "Blockchain platform — X-DGT and Plaza", "website": "Website projects", "apps": "App projects", "logo": "Logo design", "branding": "Branding", "videos": "Short videos", "design-system": "Build design system — iVA", "claude-design": "Designing with Claude — AI-assisted design & code"};
 
   const fit = () => {
     if (home.hidden) return;
