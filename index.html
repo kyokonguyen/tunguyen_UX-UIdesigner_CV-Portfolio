@@ -609,6 +609,154 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 @container cs (max-width:600px){.nv-live .cl-btn{width:100%;justify-content:center}}
 .cl .ds-live{align-self:flex-start;text-decoration:none}@container cs (max-width:600px){.cl .ds-live{width:100%;justify-content:center}}
 
+/* ---------- Selected projects ---------- */
+.sp-lead{margin:0;max-width:760px;font-size:18px;line-height:1.7;color:#e6e6e6}
+.sp-grid{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 28px}
+.sp-grid>li{display:flex;min-width:0}
+.sp-grid>li.sp-li-feat{grid-column:1/-1}
+.sp-card{display:flex;flex-direction:column;gap:18px;width:100%;color:inherit;text-decoration:none;border-radius:16px}
+.sp-card:focus-visible{outline:3px solid #1cd3cd;outline-offset:6px}
+.sp-cover{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;border-radius:14px;background:#26262b;border:1px solid #333339;transition:border-color .25s}
+.sp-cover img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.sp-card:hover .sp-cover{border-color:#5a5a63}
+.sp-card:hover .sp-cover img{transform:scale(1.03)}
+.sp-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#232327}
+.sp-ph-name{font-size:clamp(24px,3vw,40px);font-weight:700;letter-spacing:-.01em;color:#e9e9ee;text-align:center;padding:0 16px}
+.sp-ph-note{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#9a9aa3}
+.sp-body{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.sp-type{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#bdbdc6}
+.sp-type::before{content:"";width:6px;height:6px;border-radius:50%;background:#8a8a93}
+.sp-type--pro::before{background:#1cd3cd}
+.sp-type--free::before{background:#e8b15a}
+.sp-type--assess::before{background:#b9a8ff}
+.sp-type--concept::before{background:#7fc8ff}
+.sp-title{font-size:22px;line-height:1.3;font-weight:700;color:#fff;letter-spacing:-.01em}
+.sp-desc{max-width:640px;font-size:15.5px;line-height:1.6;color:#c9c9cf}
+.sp-meta{display:flex;flex-wrap:wrap;gap:2px 8px;font-size:14px;color:#9e9ea8}
+.sp-meta span+span::before{content:"·";margin-right:8px;color:#6a6a73}
+.sp-more{display:inline-flex;align-items:center;gap:6px;margin-top:4px;font-size:15px;font-weight:700;color:#1cd3cd}
+.sp-more svg{width:16px;height:16px;transition:transform .2s}
+.sp-card:hover .sp-more svg{transform:translateX(4px)}
+.sp-card--feat{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:36px;align-items:center}
+.sp-card--feat .sp-title{font-size:28px}
+.sp-more-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sp-mini{display:flex;flex-direction:column;gap:12px;color:#fff;text-decoration:none;font-weight:700}
+.sp-mini img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;border:1px solid #333339;transition:border-color .25s}
+.sp-mini:hover img{border-color:#5a5a63}
+.sp-mini span{display:inline-flex;align-items:center;gap:6px}
+.sp-mini svg{width:15px;height:15px;color:#1cd3cd}
+.sp-back{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:#1cd3cd;font-weight:700;text-decoration:none}
+.sp-back svg{width:18px;height:18px}
+.sp-back:hover{text-decoration:underline;text-underline-offset:4px}
+.case .sp-type{margin-top:4px}
+.case-title{margin:0;font-size:clamp(30px,3.2vw,40px);line-height:1.15;font-weight:700;letter-spacing:-.01em}
+.case-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:8px 0 0;padding:20px 0;border-top:1px solid #333339;border-bottom:1px solid #333339}
+.case-meta dt{font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#9e9ea8}
+.case-meta dd{margin:4px 0 0;font-size:15.5px;line-height:1.5;color:#fff}
+.case-note{padding:18px 20px;border-left:3px solid #b9a8ff;border-radius:0 12px 12px 0;background:#26262b}
+.case-note strong{display:block;margin-bottom:4px;color:#fff}
+.case-note p{margin:0;line-height:1.65;color:#d6d6dc}
+.case-sec{display:flex;flex-direction:column;gap:12px}
+.case-h5{margin:10px 0 0;font-size:17px;font-weight:700;color:#fff}
+.case-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.case-chips li{padding:6px 14px;border-radius:999px;border:1px solid #44444c;font-size:14px;color:#e0e0e6}
+.case-slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.case-slot{margin:0;display:flex;flex-direction:column;gap:8px}
+.case-slot span{display:grid;place-items:center;aspect-ratio:16/10;border-radius:12px;border:1px dashed #4a4a52;background:#232327;color:#9a9aa3;font-size:13px;letter-spacing:.05em;text-transform:uppercase}
+.case-slot figcaption{font-size:14px;color:#c9c9cf}
+.case-end{margin:16px 0 0}
+@container cs (max-width:900px){.sp-card--feat{display:flex;gap:18px}.sp-card--feat .sp-title{font-size:24px}.case-meta{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container cs (max-width:600px){.sp-grid,.sp-more-grid,.case-slots{grid-template-columns:minmax(0,1fr)}.sp-grid{gap:36px}.sp-lead{font-size:16px}.sp-title,.sp-card--feat .sp-title{font-size:20px}.sp-meta{flex-direction:column;gap:2px}.sp-meta span+span::before{display:none}}
+@media (prefers-reduced-motion:reduce){.sp-cover img,.sp-more svg{transition:none}}
+.sp-cover{width:100%;box-sizing:border-box}
+/* Selected Projects: category headings */
+.sp-sec{display:flex;flex-direction:column;gap:20px;margin-top:40px}
+.sp-sec .sp-grid{margin:0}
+.sp-cat{display:flex;align-items:baseline;gap:14px;margin:0;padding-bottom:14px;border-bottom:1px solid #333339;font-size:20px;line-height:1.4;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff}
+.sp-cat span{font-size:14px;letter-spacing:.06em;color:#1cd3cd}
+/* Sidebar: category groups */
+.nav{gap:36px}
+.nav-grp{display:flex;flex-direction:column;gap:6px}
+.nav-h{display:flex;align-items:baseline;gap:10px;margin:0 0 2px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8f8f97;line-height:1.4}
+.nav-h span{color:var(--teal)}
+.nav-grp ul{gap:0!important}
+.nav-grp a{min-height:44px!important}
+@media (max-width:900px){
+  .nav-grp,.nav-top{flex:none}
+  .side-in .nav{gap:0}
+  .side-in .nav-grp{margin-top:10px;padding-top:12px;border-top:1px solid var(--line)}
+  .side-in .nav-h{padding:0 12px;margin-bottom:4px}
+  .side-in .nav ul+ul{margin:0;padding:0;border:0}
+}
+@media (max-width:900px){.nav:not(.side-in .nav) .nav-h{display:none}}
+.nav-grp a{min-height:0!important;padding:9px 0;line-height:1.3}@media (max-width:900px){.side-in .nav-grp a{min-height:44px!important;padding:0 12px}}
+/* sidebar: smaller items, aligned with the category label text */
+@media (min-width:901px){
+  .nav-h{gap:0}
+  .nav-h span{flex:none;width:28px}
+  .nav-grp a{padding:7px 0 7px 28px!important;font-size:clamp(12.5px,.9vw,14.5px)!important;line-height:1.3;letter-spacing:.01em}
+  .nav-grp{gap:2px}
+}
+@media (min-width:901px){.side-in{grid-column:1/-1!important}}
+@media (min-width:901px){.side-in{padding-left:37px}}
+.nav-grp a{text-transform:none!important;letter-spacing:0!important;font-weight:600!important}@media (min-width:901px){.nav-grp a{font-size:clamp(13.5px,1vw,15.5px)!important}}
+@media (min-width:901px){
+  .side-in{padding-left:9px}
+  .nav-h span{width:28px;text-align:right;margin-right:10px}
+  .nav-grp a{padding-left:38px!important}
+  .side-in .side-cv{margin-left:28px}
+}
+@media (min-width:901px){
+  .nav-h span{margin-right:calc(clamp(12px,1.25vw,24px) + 7px)}
+  .nav-grp a{padding-left:calc(35px + clamp(12px,1.25vw,24px))!important}
+}
+.case-live{align-self:flex-start;text-decoration:none}
+.case-livenote{margin:0;font-size:14px;color:#a9a9b2}
+.case-shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:8px}
+.case-shots figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.case-shots img{display:block;width:100%;height:auto;border-radius:28px}
+.case-shots figcaption{font-size:14px;color:#c9c9cf;text-align:center}
+@container cs (max-width:600px){.case-shots{grid-template-columns:minmax(0,1fr)}.case-shots figure{max-width:280px;margin:0 auto}.case-live{width:100%;justify-content:center}}
+.case .case-live{background:#1cd3cd!important;color:#0b1f1f!important;box-shadow:none!important}.case .case-live:hover{background:#5ee6e1!important}
+.case-boards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.case-boards figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.case-boards a{display:block;max-height:720px;overflow:hidden;border-radius:12px;border:1px solid #333339;position:relative;transition:border-color .25s}
+.case-boards a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(transparent,#1e1e1e)}
+.case-boards a:hover{border-color:#1cd3cd}
+.case-boards img{display:block;width:100%;height:auto}
+.case-boards figcaption{font-size:14px;color:#c9c9cf}
+.case-boards figcaption span{color:#1cd3cd;font-weight:700;white-space:nowrap}
+@container cs (max-width:600px){.case-boards{grid-template-columns:minmax(0,1fr)}.case-boards a{max-height:480px}}
+.cb{display:flex;flex-direction:column;gap:16px}
+.cb-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cs .cb-tab,.cb-tab{min-height:48px;padding:0 16px;border-radius:12px;border:1px solid #3a3a42;background:#26262b;color:#d6d6dc;font:600 15px/1.3 Inter,sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.cb-tab:hover{border-color:#5a5a63;color:#fff}
+.cb-tab[aria-selected=true]{background:#1cd3cd;border-color:#1cd3cd;color:#0b1f1f}
+.cb-tab:focus-visible{outline:3px solid #1cd3cd;outline-offset:3px}
+.cb-panel{margin:0;display:flex;flex-direction:column;gap:10px}
+.cb-panel img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #333339}
+.cb-panel figcaption{font-size:14px;color:#c9c9cf}
+.cb-panel figcaption a{color:#1cd3cd;font-weight:700;white-space:nowrap;text-decoration:none}
+.cb-panel figcaption a:hover{text-decoration:underline}
+@container cs (max-width:600px){.cb-tab{font-size:14px}}
+/* Collectr case study in Collectr brand colours (#5FC3C6 teal on black, #2A5250 deep teal, #FFC500 accent) */
+.case--collectr{--cb:#5fc3c6;--cb-deep:#2a5250;--cb-ink:#0a1414}
+.case--collectr .sp-back{color:var(--cb)}
+.case--collectr .sp-type{color:var(--cb)}
+.case--collectr .sp-type::before{background:var(--cb)}
+.case--collectr .case-meta{border-color:#22393a}
+.case--collectr .case-meta dt{color:var(--cb)}
+.case--collectr .case-note{border-left-color:var(--cb);background:#122222}
+.case--collectr .cs-h4{color:#fff}
+.case--collectr .cs-ul li::marker{color:var(--cb)}
+.case--collectr .case-chips li{border-color:#2f5a5a;color:#d8f1f1;background:#0f1d1d}
+.case--collectr .case-live{background:var(--cb)!important;color:var(--cb-ink)!important}
+.case--collectr .case-live:hover{background:#94d7d9!important}
+.case--collectr .cb-tab[aria-selected=true]{background:var(--cb-deep);border-color:var(--cb-deep);color:#fff}
+.case--collectr .cb-tab:focus-visible{outline-color:var(--cb)}
+.case--collectr .cb-panel figcaption a{color:var(--cb)}
+.case--collectr .case-shots img{box-shadow:0 0 0 1px #22393a}
+
 /* ---------- Links into the CV ---------- */
 .side-cv{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;min-height:44px;padding:10px 18px;margin-top:8px;color:var(--black);background:var(--teal);font-weight:700;font-size:clamp(14px,1vw,18px);text-transform:uppercase;text-decoration:none;border-radius:10px}
 .side-cv svg{width:20px;height:20px}
@@ -1045,7 +1193,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
   </section>
   <nav class="ctas" aria-label="Get started">
     <a class="cta" href="#cv"><span>View my CV</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></a>
-    <a class="cta" href="#audit"><span>View my Portfolio</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></a>
+    <a class="cta" href="#projects"><span>View my Portfolio</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></a>
   </nav>
 </main>
 
@@ -1311,13 +1459,29 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
       </div>
     </div>
     <div class="side-in" id="side-in">
-      <nav class="nav" aria-label="Portfolio sections"><ul><li><a href="#audit" data-nav="audit">Audit platform</a></li><li><a href="#research" data-nav="research">Personal research</a></li><li><a href="#ai" data-nav="ai">AI platform</a></li><li><a href="#blockchain" data-nav="blockchain">Blockchain platform</a></li><li><a href="#website" data-nav="website">Website</a></li><li><a href="#apps" data-nav="apps">Apps</a></li><li><a href="#claude-design" data-nav="claude-design">AI design &amp; code</a></li></ul><ul><li><a href="#logo" data-nav="logo">Logo</a></li><li><a href="#branding" data-nav="branding">Branding</a></li><li><a href="#videos" data-nav="videos">Short videos</a></li><li><a href="#design-system" data-nav="design-system">Build design system</a></li></ul></nav>
+      <nav class="nav" aria-label="Portfolio sections"><div class="nav-grp" role="group" aria-labelledby="navh-01"><p class="nav-h" id="navh-01"><span>01</span>Product &amp; UX/UI design</p><ul><li><a href="#audit" data-nav="audit">Audit platform</a></li><li><a href="#ai" data-nav="ai">AI platform</a></li><li><a href="#blockchain" data-nav="blockchain">Blockchain platform</a></li><li><a href="#website" data-nav="website">Website &amp; web applications</a></li><li><a href="#apps" data-nav="apps">Mobile apps</a></li><li><a href="#design-system" data-nav="design-system">Design system &amp; components</a></li></ul></div><div class="nav-grp" role="group" aria-labelledby="navh-02"><p class="nav-h" id="navh-02"><span>02</span>Research &amp; experiments</p><ul><li><a href="#research" data-nav="research">Personal research</a></li><li><a href="#claude-design" data-nav="claude-design">AI design &amp; code</a></li><li><a href="#project-collectr" data-nav="assessments">Recruitment design assessments</a></li></ul></div><div class="nav-grp" role="group" aria-labelledby="navh-03"><p class="nav-h" id="navh-03"><span>03</span>Graphic &amp; brand design</p><ul><li><a href="#logo" data-nav="logo">Logo design</a></li><li><a href="#branding" data-nav="branding">Brand identity &amp; branding</a></li><li><a href="#videos" data-nav="videos">Motion &amp; short videos</a></li></ul></div></nav>
       <a class="side-cv" href="#cv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>View my CV</a>
     </div>
   </aside>
 
   <main class="content" id="content">
 
+    <section class="view" id="v-projects" data-nav="projects" aria-label="Selected Projects" hidden>
+      <h2 class="sr">Selected Projects</h2>
+      <div class="cs"><div class="cs-col cs-top cs-article sp" style="--dot:#1cd3cd"><h3 class="cs-dot cs-title">Selected Projects</h3><p class="sp-lead">A curated selection of product design work, exploring complex problems and turning ideas into clear, intuitive digital experiences.</p><section class="sp-sec" aria-label="Product &amp; UX/UI design"><h4 class="sp-cat"><span>01</span>Product &amp; UX/UI design</h4><ul class="sp-grid"><li class="sp-li-feat"><a class="sp-card sp-card--feat" href="#audit"><span class="sp-cover"><img src="sp-levvia.webp" width="960" height="600" loading="eager" decoding="async" alt=""></span><span class="sp-body"><span class="sp-type sp-type--pro">Professional Project</span><span class="sp-title">Levvia (Deloitte)</span><span class="sp-desc">Digital audit platform for smaller private audits. Features for Levvia 3.0, from data visualisation and data quality to ERP integration and Copilot.</span><span class="sp-meta"><span>Audit / Financial reporting platform</span><span>UX/UI Designer</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li><li class=""><a class="sp-card" href="#audit-streamworks"><span class="sp-cover"><img src="sp-streamworks.webp" width="960" height="600" loading="eager" decoding="async" alt=""></span><span class="sp-body"><span class="sp-type sp-type--pro">Professional Project</span><span class="sp-title">Streamworks Tech</span><span class="sp-desc">Cloud-based client engagement platform for accounting and audit firms.</span><span class="sp-meta"><span>Client engagement / Accounting SaaS</span><span>UX/UI Designer, selected features</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li><li class=""><a class="sp-card" href="#ai"><span class="sp-cover"><img src="sp-ai.webp" width="960" height="600" loading="eager" decoding="async" alt=""></span><span class="sp-body"><span class="sp-type sp-type--pro">Professional Project</span><span class="sp-title">Ayita &amp; PAMOLA</span><span class="sp-desc">Conversational AI, personalised assistants and AI model management in one environment.</span><span class="sp-meta"><span>AI / Conversational platform</span><span>UX/UI Designer</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li><li class=""><a class="sp-card" href="#blockchain"><span class="sp-cover"><img src="sp-blockchain.webp" width="960" height="600" loading="lazy" decoding="async" alt=""></span><span class="sp-body"><span class="sp-type sp-type--pro">Professional Project</span><span class="sp-title">X-DGT &amp; Plaza</span><span class="sp-desc">Onboarding, wallet and dashboard experiences for blockchain products.</span><span class="sp-meta"><span>Web3 / Blockchain</span><span>UX/UI Designer</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li><li class=""><a class="sp-card" href="#website"><span class="sp-cover"><img src="sp-website.webp" width="960" height="600" loading="lazy" decoding="async" alt=""></span><span class="sp-body"><span class="sp-title">Business websites</span><span class="sp-desc">Responsive websites including Conarum, DTX, KNP and El Toro.</span><span class="sp-meta"><span>Marketing websites</span><span>UI Designer</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li><li class=""><a class="sp-card" href="#project-eps"><span class="sp-cover sp-ph"><span class="sp-ph-name">EPS, construction platform</span><span class="sp-ph-note">Visuals coming soon</span></span><span class="sp-body"><span class="sp-type sp-type--free">Freelance Project</span><span class="sp-title">EPS, construction platform</span><span class="sp-desc">A construction platform supporting business operations and user workflows (Norway, 2016–2019).</span><span class="sp-meta"><span>Construction</span><span>Freelance UX/UI Designer</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li><li class=""><a class="sp-card" href="#project-ecommerce"><span class="sp-cover sp-ph"><span class="sp-ph-name">E-commerce (Epomi)</span><span class="sp-ph-note">Visuals coming soon</span></span><span class="sp-body"><span class="sp-type sp-type--pro">Professional Project</span><span class="sp-title">E-commerce (Epomi)</span><span class="sp-desc">Digital experiences and website interfaces for e-commerce and business applications.</span><span class="sp-meta"><span>E-commerce</span><span>Senior Graphic / UX/UI Designer</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li><li class=""><a class="sp-card" href="#apps"><span class="sp-cover"><img src="sp-apps.webp" width="960" height="600" loading="lazy" decoding="async" alt=""></span><span class="sp-body"><span class="sp-title">GRFN, SOM and more</span><span class="sp-desc">Consumer mobile apps, from meditation music to food ordering.</span><span class="sp-meta"><span>Mobile apps</span><span>UX/UI Designer</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li><li class=""><a class="sp-card" href="#design-system"><span class="sp-cover"><img src="sp-designsystem.webp" width="960" height="600" loading="lazy" decoding="async" alt=""></span><span class="sp-body"><span class="sp-type sp-type--pro">Professional Project</span><span class="sp-title">iVA design system</span><span class="sp-desc">Variables for colour, spacing and light / dark mode, with reusable components.</span><span class="sp-meta"><span>Design system</span><span>UX/UI Designer</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li></ul></section><section class="sp-sec" aria-label="Research &amp; experiments"><h4 class="sp-cat"><span>02</span>Research &amp; experiments</h4><ul class="sp-grid"><li class="sp-li-feat"><a class="sp-card sp-card--feat" href="#project-collectr"><span class="sp-cover"><img src="sp-collectr.webp" width="960" height="600" loading="lazy" decoding="async" alt=""></span><span class="sp-body"><span class="sp-type sp-type--assess">Design Assessment</span><span class="sp-title">Collectr</span><span class="sp-desc">A design challenge to improve the Collectr mobile app through a Home page redesign and a splash screen animation.</span><span class="sp-meta"><span>Collectibles / Trading card platform</span><span>UX/UI Designer</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li><li class=""><a class="sp-card" href="#research"><span class="sp-cover"><img src="sp-neuraverse.webp" width="960" height="600" loading="lazy" decoding="async" alt=""></span><span class="sp-body"><span class="sp-type sp-type--concept">Independent Concept</span><span class="sp-title">Neuraverse</span><span class="sp-desc">An AI-powered network connecting human knowledge, expertise and real-world experience.</span><span class="sp-meta"><span>AI / Knowledge network</span><span>UX/UI Designer, product strategy</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li><li class=""><a class="sp-card" href="#claude-design"><span class="sp-cover"><img src="sp-claude.webp" width="960" height="600" loading="lazy" decoding="async" alt=""></span><span class="sp-body"><span class="sp-type sp-type--concept">Independent Concept</span><span class="sp-title">Designing with Claude</span><span class="sp-desc">Interactive prototypes, a design system and a mobile entry flow built with Claude Design.</span><span class="sp-meta"><span>AI-assisted design</span><span>UX/UI Designer</span></span><span class="sp-more">View project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></span></a></li></ul></section><section class="sp-sec" aria-label="Graphic &amp; brand design"><h4 class="sp-cat"><span>03</span>Graphic &amp; brand design</h4><ul class="sp-more-grid"><li><a class="sp-mini" href="#logo"><img src="sp-logo.webp" width="960" height="600" loading="lazy" decoding="async" alt=""><span>Logo design <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></a></li><li><a class="sp-mini" href="#branding"><img src="sp-branding.webp" width="960" height="600" loading="lazy" decoding="async" alt=""><span>Brand identity &amp; branding <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></a></li><li><a class="sp-mini" href="#videos"><img src="sp-videos.webp" width="960" height="600" loading="lazy" decoding="async" alt=""><span>Motion &amp; short videos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6l6 6-6 6"/><path d="M13 6l6 6-6 6"/></svg></span></a></li></ul></section></div></div>
+    </section>
+    <section class="view" id="v-project-collectr" data-nav="assessments" aria-label="Collectr — Design assessment" hidden>
+      <h2 class="sr">Collectr — Design assessment</h2>
+      <div class="cs"><div class="cs-col cs-top cs-article case case--collectr" style="--dot:#1cd3cd"><a class="sp-back" href="#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 6l-6 6 6 6"/><path d="M11 6l-6 6 6 6"/></svg>Selected projects</a><span class="sp-type sp-type--assess">Design Assessment</span><h3 class="case-title">Collectr</h3><p class="sp-lead">A design challenge focused on improving the Collectr mobile app experience through a Home page redesign and splash screen animation.</p><dl class="case-meta"><div><dt>Category</dt><dd>Collectibles / Trading card platform</dd></div><div><dt>Role</dt><dd>UX/UI Designer</dd></div><div><dt>Project type</dt><dd>Recruitment design assessment</dd></div><div><dt>Scope</dt><dd>Product UX/UI design</dd></div></dl><aside class="case-note"><strong>About this project</strong><p>This work was created as part of a recruitment design assessment. I was not a Collectr employee or a member of its product team, and this design was not adopted, implemented or released. It is a design concept that shows my approach to UX problem-solving and visual design.</p></aside><section class="case-sec"><h4 class="cs-h4">01. Project overview</h4><p class="cs-p">A design challenge focused on improving the Collectr mobile app experience through a Home page redesign and splash screen animation. Everything shown here is a proposed solution, not a shipped product feature.</p></section><section class="case-sec"><h4 class="cs-h4">02. My contribution</h4><h5 class="case-h5">1. Home page redesign</h5><ul class="cs-ul"><li>Redesigned the Home experience for iOS and Android.</li><li>Reviewed the existing information hierarchy and content organisation.</li><li>Reorganised the Portfolio and Collection selectors.</li><li>Prioritised portfolio overview, collection insights, market discovery and community content.</li><li>Explored different content presentation approaches to improve discoverability and space efficiency.</li></ul><h5 class="case-h5">2. UX rationale</h5><ul class="cs-ul"><li>Identified usability and information hierarchy challenges.</li><li>Explained design decisions and content distribution.</li><li>Considered mobile ergonomics and platform conventions.</li><li>Focused on fitting essential information within the initial viewport.</li></ul><h5 class="case-h5">3. Splash screen animation</h5><ul class="cs-ul"><li>Developed a motion concept based on Collectr&#x27;s supplied visual identity.</li><li>Explored geometric shapes, subtle parallax and holographic light reflections.</li><li>Designed a brand reveal and transition into the Home experience.</li><li>Considered the startup experience and motion accessibility.</li></ul></section><section class="case-sec"><h4 class="cs-h4">03. Key design considerations</h4><ul class="case-chips"><li>Information hierarchy</li><li>Content prioritisation</li><li>Mobile-first experience</li><li>iOS and Android platform awareness</li><li>Brand identity and motion design</li></ul></section><section class="case-sec"><h4 class="cs-h4">04. Proposed design</h4><a class="cl-btn case-live" href="https://claude.ai/artifact/TjViAnxNLxa1Go7ogQ14ma" target="_blank" rel="noopener">View interactive preview <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><p class="case-livenote">Plays the splash animation, then the Home screen. Switch between iOS and Android. A concept prototype, not the released Collectr app.</p><div class="case-shots"><figure><img src="col-splash.webp" width="520" height="1100" loading="lazy" decoding="async" alt="Splash screen animation (frame)"><figcaption>Splash screen animation (frame)</figcaption></figure><figure><img src="col-home-ios.webp" width="520" height="1100" loading="lazy" decoding="async" alt="Home page redesign: iOS"><figcaption>Home page redesign: iOS</figcaption></figure><figure><img src="col-home-android.webp" width="520" height="1100" loading="lazy" decoding="async" alt="Home page redesign: Android"><figcaption>Home page redesign: Android</figcaption></figure></div></section><section class="case-sec"><h4 class="cs-h4">05. Design rationale</h4><p class="cs-p">The full rationale boards from my submission: the splash screen options and launch flow, and the Home page redesign decisions.</p><div class="cb"><div class="cb-tabs" role="tablist" aria-label="Design rationale boards"><button type="button" role="tab" class="cb-tab" id="cbt-0" aria-controls="cbp-0" aria-selected="true" tabindex="0">Splash screen</button><button type="button" role="tab" class="cb-tab" id="cbt-1" aria-controls="cbp-1" aria-selected="false" tabindex="-1">Home page redesign</button></div><figure class="cb-panel" role="tabpanel" id="cbp-0" aria-labelledby="cbt-0"><img src="col-rationale-splash.webp" width="1280" height="2452" loading="lazy" decoding="async" alt="Splash screen: platform compliance, launch options and app launch flow"><figcaption>Splash screen: platform compliance, launch options and app launch flow <a href="col-rationale-splash.webp" target="_blank" rel="noopener">Open full size ↗</a></figcaption></figure><figure class="cb-panel" role="tabpanel" id="cbp-1" aria-labelledby="cbt-1" hidden><img src="col-rationale-home.webp" width="1280" height="4962" loading="lazy" decoding="async" alt="Home page redesign: hierarchy, content presentation, global actions and outcome"><figcaption>Home page redesign: hierarchy, content presentation, global actions and outcome <a href="col-rationale-home.webp" target="_blank" rel="noopener">Open full size ↗</a></figcaption></figure></div><script>(function(){var r=document.currentScript.previousElementSibling,t=[].slice.call(r.querySelectorAll(".cb-tab")),p=[].slice.call(r.querySelectorAll(".cb-panel"));function go(i,f){t.forEach(function(b,k){b.setAttribute("aria-selected",k===i);b.tabIndex=k===i?0:-1});p.forEach(function(x,k){x.hidden=k!==i});if(f)t[i].focus()}t.forEach(function(b,i){b.addEventListener("click",function(){go(i)});b.addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();go((i+(e.key==="ArrowRight"?1:t.length-1))%t.length,1)}})})})();</script></section></div></div>
+    </section>
+    <section class="view" id="v-project-eps" data-nav="website" aria-label="EPS — Construction platform" hidden>
+      <h2 class="sr">EPS — Construction platform</h2>
+      <div class="cs"><div class="cs-col cs-top cs-article case case--eps" style="--dot:#1cd3cd"><a class="sp-back" href="#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 6l-6 6 6 6"/><path d="M11 6l-6 6 6 6"/></svg>Selected projects</a><span class="sp-type sp-type--free">Freelance Project</span><h3 class="case-title">EPS, construction platform</h3><p class="sp-lead">A construction platform designed to support business operations and user workflows.</p><dl class="case-meta"><div><dt>Category</dt><dd>Construction</dd></div><div><dt>Role</dt><dd>Freelance UX/UI Designer</dd></div><div><dt>Project type</dt><dd>Freelance project</dd></div><div><dt>Timeline</dt><dd>2016–2019</dd></div></dl><section class="case-sec"><h4 class="cs-h4">01. Project overview</h4><p class="cs-p">Designed a construction platform in Norway to support business operations and user workflows.</p></section><section class="case-sec"><h4 class="cs-h4">02. My role &amp; responsibilities</h4><ul class="cs-ul"><li>Collaborated with the Product Owner (PO) to research, analyse and clarify business requirements.</li><li>Discussed product concepts and translated requirements into product structures, layouts and UI designs.</li><li>Developed design solutions to communicate product functionality.</li><li>Conducted design testing and gathered customer feedback to validate and refine the product experience.</li></ul></section><section class="case-sec"><h4 class="cs-h4">03. Final UI / screens</h4><div class="case-slots"><figure class="case-slot"><span>Image to be added</span><figcaption>Key screen</figcaption></figure><figure class="case-slot"><span>Image to be added</span><figcaption>Key screen</figcaption></figure><figure class="case-slot"><span>Image to be added</span><figcaption>Workflow</figcaption></figure></div></section></div></div>
+    </section>
+    <section class="view" id="v-project-ecommerce" data-nav="website" aria-label="E-commerce — Epomi" hidden>
+      <h2 class="sr">E-commerce — Epomi</h2>
+      <div class="cs"><div class="cs-col cs-top cs-article case case--ecommerce" style="--dot:#1cd3cd"><a class="sp-back" href="#projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 6l-6 6 6 6"/><path d="M11 6l-6 6 6 6"/></svg>Selected projects</a><span class="sp-type sp-type--pro">Professional Project</span><h3 class="case-title">E-commerce (Epomi)</h3><p class="sp-lead">Digital experiences and website interfaces for e-commerce and business applications.</p><dl class="case-meta"><div><dt>Category</dt><dd>E-commerce</dd></div><div><dt>Role</dt><dd>Senior Graphic / UX/UI Designer</dd></div><div><dt>Project type</dt><dd>Professional project</dd></div><div><dt>Timeline</dt><dd>2017–2018</dd></div></dl><section class="case-sec"><h4 class="cs-h4">01. My role &amp; responsibilities</h4><ul class="cs-ul"><li>Designed digital experiences and website interfaces for e-commerce and business applications.</li><li>Developed visual concepts, website layouts and brand identity materials.</li></ul></section><section class="case-sec"><h4 class="cs-h4">02. Final UI / screens</h4><div class="case-slots"><figure class="case-slot"><span>Image to be added</span><figcaption>Storefront</figcaption></figure><figure class="case-slot"><span>Image to be added</span><figcaption>Product page</figcaption></figure><figure class="case-slot"><span>Image to be added</span><figcaption>Checkout</figcaption></figure></div></section></div></div>
+    </section>
     <section class="view" id="v-audit" data-nav="audit" aria-label="Audit platform — Levvia (Deloitte)" hidden>
       <h2 class="sr">Audit platform — Levvia (Deloitte)</h2>
       <nav class="tabs" aria-label="Audit platform projects"><a class="tab" href="#audit" style="--tc:#7ab648" aria-current="page">Levvia overview</a><a class="tab" href="#audit-streamworks" style="--tc:#6fc8b8">Streamworks Tech overview</a></nav><div class="cs">
@@ -2562,8 +2726,8 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 </div>
 </div>
     </section>
-    <section class="view" id="v-design-system" data-nav="design-system" aria-label="Build design system — iVA" hidden>
-      <h2 class="sr">Build design system — iVA</h2>
+    <section class="view" id="v-design-system" data-nav="design-system" aria-label="Design system & components — iVA" hidden>
+      <h2 class="sr">Design system & components — iVA</h2>
       <div class="cs"><div class="cs-col cs-top"><div class="cs-col"><h3 class="cs-h">Variables Light/Dark mode switch</h3><img class="fig fig-l" src="designsystem-1.webp" width="1302" height="1050" style="--nw:1302px;--nwn:1302;aspect-ratio:1302/1050" loading="lazy" decoding="async" alt=""><h3 class="cs-h">Variables Color, padding, Gap....</h3><div class="cs-col"><div class="cs-row" style="--gap:72px"><div class="cs-cell tall" style="flex:386 1 0"><img class="fig fig-l" src="designsystem-2.webp" width="386" height="932" style="--nw:386px;--nwn:386;aspect-ratio:386/932" loading="lazy" decoding="async" alt=""></div><div class="cs-cell tall" style="flex:386 1 0"><img class="fig fig-l" src="designsystem-3.webp" width="386" height="676" style="--nw:386px;--nwn:386;aspect-ratio:386/676" loading="lazy" decoding="async" alt=""></div><div class="cs-cell tall" style="flex:386 1 0"><img class="fig fig-l" src="designsystem-4.webp" width="386" height="597" style="--nw:386px;--nwn:386;aspect-ratio:386/597" loading="lazy" decoding="async" alt=""></div></div></div><h3 class="cs-h">Variables Color, padding, Gap....</h3><img class="fig fig-l" src="designsystem-5.webp" width="1302" height="872" style="--nw:1302px;--nwn:1302;aspect-ratio:1302/872" loading="lazy" decoding="async" alt=""></div></div></div>
     </section>
     <section class="view" id="v-claude-design" data-nav="claude-design" aria-label="Designing with Claude — AI-assisted design & code" hidden>
@@ -2677,7 +2841,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
   const links = [...document.querySelectorAll('.nav a')];
   const topBtn = document.getElementById('top');
   const word = document.getElementById('word');
-  const titles = {"audit": "Audit platform — Levvia (Deloitte)", "audit-streamworks": "Audit platform — Streamworks Tech", "research": "Personal research — Neuraverse", "ai": "AI platform — Ayita and PAMOLA", "blockchain": "Blockchain platform — X-DGT and Plaza", "website": "Website projects", "apps": "App projects", "logo": "Logo design", "branding": "Branding", "videos": "Short videos", "design-system": "Build design system — iVA", "claude-design": "Designing with Claude — AI-assisted design & code"};
+  const titles = {"projects": "Selected Projects", "project-collectr": "Collectr — Design assessment", "project-eps": "EPS — Construction platform", "project-ecommerce": "E-commerce — Epomi", "audit": "Audit platform — Levvia (Deloitte)", "audit-streamworks": "Audit platform — Streamworks Tech", "research": "Personal research — Neuraverse", "ai": "AI platform — Ayita and PAMOLA", "blockchain": "Blockchain platform — X-DGT and Plaza", "website": "Website projects", "apps": "App projects", "logo": "Logo design", "branding": "Branding", "videos": "Short videos", "design-system": "Design system & components — iVA", "claude-design": "Designing with Claude — AI-assisted design & code"};
 
   const fit = () => {
     if (home.hidden) return;
