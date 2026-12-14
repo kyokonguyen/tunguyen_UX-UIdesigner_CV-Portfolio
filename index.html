@@ -756,6 +756,82 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 .case--collectr .cb-tab:focus-visible{outline-color:var(--cb)}
 .case--collectr .cb-panel figcaption a{color:var(--cb)}
 .case--collectr .case-shots img{box-shadow:0 0 0 1px #22393a}
+/* SQM case */
+.case--sqm{--cb:#8ea6ff;--cb-deep:#2f3c78}
+.case--sqm .sp-type{color:var(--cb)}
+.case--sqm .sp-type::before{background:var(--cb)}
+.case--sqm .cs-h4{color:#fff}
+.case--sqm .case-live{background:var(--cb)!important;color:#0d1230!important;box-shadow:none!important}
+.case--sqm .case-live:hover{background:#b3c2ff!important}
+.case--sqm .cb-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}
+.case--sqm .cb-tab[aria-selected=true]{background:var(--cb-deep);border-color:var(--cb-deep);color:#fff}
+.case--sqm .cb-tab:focus-visible{outline-color:var(--cb)}
+.sqm-steps{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:s}
+.sqm-steps li{counter-increment:s;position:relative;padding:16px 16px 16px 52px;border:1px solid #33384f;border-radius:12px;background:#1b1d29;display:flex;flex-direction:column;gap:4px}
+.sqm-steps li::before{content:counter(s);position:absolute;left:16px;top:16px;width:24px;height:24px;border-radius:50%;background:var(--cb);color:#0d1230;font:700 13px/24px Inter,sans-serif;text-align:center}
+.sqm-steps b{color:#fff;font-size:15px;line-height:1.3}
+.sqm-steps small{color:#a9aec4;font-size:13px}
+.sqm-cmp{display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:4px}
+.sqm-cmp span{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px}
+.sqm-cmp .b{background:#3a1f22;color:#ffb4b4}
+.sqm-cmp .a{background:#1d3326;color:#a6e8bd}
+.sqm-panel{display:grid!important;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:20px;align-items:start}
+.sqm-panel[hidden]{display:none!important}
+.sqm-panel figure,.sqm-after figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.sqm-panel img,.sqm-after img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 0 0 1px #33384f;background:#fff}
+.sqm-panel figcaption,.sqm-after figcaption{font-size:14px;color:#c9c9cf}
+.sqm-pain{border:1px solid #33384f;border-radius:12px;padding:18px;background:#1b1d29}
+.sqm-pain-h{margin:0 0 10px;font-weight:700;color:#ffb4b4;font-size:15px}
+.sqm-pain ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.5;color:#d6d6dc}
+.sqm-pain ol b{display:block;color:#fff}
+.sqm-fix{margin:14px 0 0;padding-top:14px;border-top:1px solid #33384f;font-size:14px;line-height:1.5;color:#d6d6dc}
+.sqm-fix b{display:block;color:#a6e8bd}
+.sqm-after{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.sqm-imp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:8px}
+.sqm-imp article{border:1px solid #33384f;border-radius:12px;padding:18px;background:#1b1d29}
+.sqm-imp h5{margin:0 0 10px;color:#fff;font-size:16px}
+.sqm-imp dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:14px;line-height:1.5}
+.sqm-imp dt{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding-top:3px}
+.sqm-imp dt.b{color:#ffb4b4}.sqm-imp dt.a{color:#a6e8bd}.sqm-imp dt.n{color:var(--cb)}
+.sqm-imp dd{margin:0;color:#d6d6dc}
+@container cs (max-width:900px){.sqm-panel{grid-template-columns:minmax(0,1fr)}.sqm-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.case--sqm .cb-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container cs (max-width:640px){.sqm-after,.sqm-imp,.sqm-steps{grid-template-columns:minmax(0,1fr)}}
+.tabs{column-gap:clamp(20px,3cqw,48px)}
+.sqm-imp h5{font-weight:600}
+#v-audit .tab,#v-audit-streamworks .tab,#v-audit-sqm .tab{font-size:clamp(18px,2cqw,26px)}
+.sqm-in{display:flex;flex-direction:column;gap:20px;margin-top:8px}
+.sqm-in .sqm-steps,.sqm-in .sqm-cmp{margin-top:0}
+.sqm-in{--cb:#6fc8b8;--cb-deep:#24544c}
+.sqm-in .case-live{color:#0b1f1c!important}
+.sqm-in .case-live:hover{background:#9adccf!important}
+.sqm-in .sqm-steps li::before{color:#0b1f1c}
+.tb-in .cb-tabs{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.tb-tag{display:inline-block;margin-right:8px;padding:2px 8px;border-radius:999px;background:#24544c;color:#bfeee5;font-size:11px;font-weight:700;letter-spacing:.04em;vertical-align:2px}
+.sw-feat{margin-top:8px;display:flex;flex-direction:column;gap:20px}
+.sw-tabs{grid-template-columns:repeat(3,minmax(0,1fr))!important;position:sticky;top:0;z-index:5;background:#1e1e1e;padding:10px 0;margin:0 0 -4px}
+.sw-tab{display:flex!important;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;padding:12px 16px!important;height:auto!important}
+.sw-tab span{font-weight:700;font-size:15px;line-height:1.3}
+.sw-tab small{font-size:12px;font-weight:500;opacity:.75}
+.sw-tab[aria-selected=true]{background:#24544c!important;border-color:#6fc8b8!important;color:#fff!important}
+.sw-panel>.cs-block:first-of-type{margin-top:0}
+.sw-label{margin:0;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6fc8b8}
+@container cs (max-width:700px){.sw-tabs{grid-template-columns:minmax(0,1fr)!important;position:static}}
+.sw-hint{margin:0 0 -8px;font-size:14px;color:#a9aec4}
+.sw-tab{flex-direction:row!important;align-items:center!important;gap:12px!important;cursor:pointer;border:1px solid #3a3f52!important;background:#1b1d29!important;color:#d6d6dc!important;transition:border-color .15s,background .15s,transform .15s}
+.sw-txt{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.sw-num{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:#2a2e3d;color:#a9aec4}
+.sw-ico{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#2a2e3d;color:#a9aec4;transition:transform .15s,background .15s}
+.sw-ico svg{width:16px;height:16px}
+.sw-tab:hover{border-color:#6fc8b8!important;background:#20262b!important;transform:translateY(-1px)}
+.sw-tab:hover .sw-ico{background:#6fc8b8;color:#0b1f1c;transform:translateX(2px)}
+.sw-tab[aria-selected=true]{background:#24544c!important;border-color:#6fc8b8!important;color:#fff!important}
+.sw-tab[aria-selected=true] .sw-num{background:#6fc8b8;color:#0b1f1c}
+.sw-tab[aria-selected=true] .sw-ico{background:#6fc8b8;color:#0b1f1c;transform:rotate(90deg)}
+.sw-tab:focus-visible{outline:2px solid #6fc8b8;outline-offset:2px}
+.sw-panel>.cs-block:first-child{margin-top:8px!important;padding-top:0!important}
+.sqm-in>.case-live:first-child{margin-top:32px}
+.sw-panel .cs-bar{font-size:20px!important}
+.sw-feat{margin-top:32px}
 
 /* ---------- Links into the CV ---------- */
 .side-cv{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;min-height:44px;padding:10px 18px;margin-top:8px;color:var(--black);background:var(--teal);font-weight:700;font-size:clamp(14px,1vw,18px);text-transform:uppercase;text-decoration:none;border-radius:10px}
@@ -1472,7 +1548,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
     </section>
     <section class="view" id="v-audit" data-nav="audit" aria-label="Audit platform — Levvia (Deloitte)" hidden>
       <h2 class="sr">Audit platform — Levvia (Deloitte)</h2>
-      <nav class="tabs" aria-label="Audit platform projects"><a class="tab" href="#audit" style="--tc:#7ab648" aria-current="page">Levvia overview</a><a class="tab" href="#audit-streamworks" style="--tc:#6fc8b8">Streamworks Tech overview</a></nav><div class="cs">
+      <nav class="tabs" aria-label="Audit platform projects"><a class="tab" href="#audit" style="--tc:#7ab648" aria-current="page">Levvia</a><a class="tab" href="#audit-streamworks" style="--tc:#6fc8b8">Streamworks Tech</a></nav><div class="cs">
 <div class="content-stretch flex flex-col gap-[72px] items-start relative size-full">
 <div class="content-stretch flex items-start justify-center pr-[var(--xxxl,32px)] pt-[96px] relative shrink-0 w-full">
 <div class="content-stretch flex flex-[1_0_0] flex-col gap-[24px] items-start min-w-px relative">
@@ -1497,7 +1573,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 </div>
 <div class="[word-break:break-word] content-stretch flex flex-col items-start leading-[32px] not-italic px-[var(--sm,8px)] relative shrink-0 text-[16px] text-[color:var(--white,white)] w-full">
 <p class="font-bold relative shrink-0 w-full">
-              As a UX/UI Designer working on Levvia 3.0, I contributed to several product features, including: Data Visualization, Finding Common Tools, Data Quality Dashboard, Quality Check, ERP Integration, ADC (Audit Delivery Center), Levvia Copilot
+              As an outsourcing UX/UI designer working on Levvia 3.0, I contributed to several product features, including: Data Visualization, Finding Common Tools, Data Quality Dashboard, Quality Check, ERP Integration, ADC (Audit Delivery Center), Levvia Copilot
             </p>
 <p class="font-normal relative shrink-0 w-full">
               My responsibilities covered user research, workflow analysis, interaction design, prototyping, and collaboration with stakeholders and development teams to improve the overall user experience.
@@ -1979,18 +2055,23 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
     </section>
     <section class="view" id="v-audit-streamworks" data-nav="audit" aria-label="Audit platform — Streamworks Tech" hidden>
       <h2 class="sr">Audit platform — Streamworks Tech</h2>
-      <nav class="tabs" aria-label="Audit platform projects"><a class="tab" href="#audit" style="--tc:#7ab648">Levvia overview</a><a class="tab" href="#audit-streamworks" style="--tc:#6fc8b8" aria-current="page">Streamworks Tech overview</a></nav><div class="cs"><div class="cs-col cs-top cs-article" style="--dot:#6fc8b8">
+      <nav class="tabs" aria-label="Audit platform projects"><a class="tab" href="#audit" style="--tc:#7ab648">Levvia</a><a class="tab" href="#audit-streamworks" style="--tc:#6fc8b8" aria-current="page">Streamworks Tech</a></nav><div class="cs"><div class="cs-col cs-top cs-article" style="--dot:#6fc8b8">
 <div class="cs-split">
 <div class="cs-col">
 <a class="cs-link cs-teal" href="https://streamworkstech.com/" rel="noopener" target="_blank">Streamworks Tech site</a>
-<p class="cs-p"><strong>Streamworks Tech</strong> is an intelligent, cloud-based client engagement platform that enables firms to leverage the best of today’s technology to create a better engagement experience for practitioners and their respective clients.</p>
-<p class="cs-p">Streamworks Tech’s technology has been used on over 50,000 successful small to mid-sized client engagements to date in 90 countries and has several enterprise customers such as large accounting firms, public audit offices, and national associations that are building customized solutions on the platform.</p>
 </div>
 <img alt="" class="fig fig-l cs-logo" decoding="async" height="40" loading="lazy" src="streamworks-0.webp" style="--nw:317px;--nwn:317;aspect-ratio:317/40" width="317"/>
 </div>
-<p class="cs-p">As a designer for some features streamworktech. I worked on some features like Risk Assessment (SQM), Trial Balance upload ( Streamworktech)</p>
+<p class="cs-p">I worked with Streamworks Tech as an outsourcing designer, on three features: Audit quality management (SQM), Trial Balance upload &amp; mapping, and the Financial Statement Generator.</p>
+<div class="sw-feat"><p class="sw-hint">3 features · select one to see its case study</p><div class="cb-tabs sw-tabs" role="tablist" aria-label="Streamworks Tech features">
+<button type="button" role="tab" class="cb-tab sw-tab" id="swt-sqm" aria-controls="swp-sqm" aria-selected="true" tabindex="0"><b class="sw-num">01</b><span class="sw-txt"><span>Audit quality management</span><small>Firm quality management · CSQM 1</small></span><i class="sw-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></i></button>
+<button type="button" role="tab" class="cb-tab sw-tab" id="swt-tb" aria-controls="swp-tb" aria-selected="false" tabindex="-1"><b class="sw-num">02</b><span class="sw-txt"><span>Trial Balance upload &amp; mapping</span><small>Financial statement engagement</small></span><i class="sw-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></i></button>
+<button type="button" role="tab" class="cb-tab sw-tab" id="swt-fsg" aria-controls="swp-fsg" aria-selected="false" tabindex="-1"><b class="sw-num">03</b><span class="sw-txt"><span>Financial Statement Generator</span><small>Financial statement engagement</small></span><i class="sw-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></i></button>
+</div>
+<div class="sw-panel" role="tabpanel" id="swp-sqm" aria-labelledby="swt-sqm">
 <section class="cs-block">
-<h3 class="cs-bar">Improve <span class="uppercase">Risk Assessment</span></h3>
+<h3 class="cs-bar">Audit quality management (SQM)</h3>
+<p class="cs-p">A redesign of the risk assessment workflow in the System of Quality Management: objectives, risks, responses and monitoring brought together on one connected screen.</p>
 <h4 class="cs-dot">The context</h4>
 <p class="cs-p">Each audit objective may be associated with multiple risks. Auditors need to assess these risks to understand potential misstatements, evaluate their significance, and determine appropriate audit responses.</p>
 <h4 class="cs-dot">Pain points</h4>
@@ -2000,10 +2081,44 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 <h4 class="cs-dot">Solution</h4>
 <p class="cs-p">Provide a collapsible overview of risks grouped by audit objective, allowing auditors to scan risk summaries at a glance and expand individual risks to review details, assessments, and responses when needed.</p>
 </section>
-<h3 class="cs-before">Before</h3>
-<div class="cs-grid2"><img alt="" class="fig fig-l" decoding="async" height="300" loading="lazy" src="streamworks-1.webp" style="--nw:583px;--nwn:583;aspect-ratio:583/300" width="583"/><img alt="" class="fig fig-l" decoding="async" height="300" loading="lazy" src="streamworks-2.webp" style="--nw:583px;--nwn:583;aspect-ratio:583/300" width="583"/></div>
-<h3 class="cs-after">After</h3>
-<img alt="" class="fig fig-l" decoding="async" height="894" loading="lazy" src="streamworks-3.webp" style="--nw:1238px;--nwn:1238;aspect-ratio:1238/894" width="1238"/>
+<div class="case--sqm sqm-in">
+<a class="cl-btn case-live" href="https://claude.ai/artifact/UebRnFCg56xSgxkUz76TUq" target="_blank" rel="noopener">Open the live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+<p class="case-livenote">An interactive prototype of the redesign with Before, After and Improvements tabs. It uses placeholder content.</p>
+<h4 class="cs-dot">How SQM works</h4><p class="cs-p">The firm’s System of Quality Management follows one chain: objectives, the risks to them, the responses to those risks, and the monitoring that checks the responses work. The old product split that chain across separate forms; the redesign keeps it together.</p>
+<ol class="sqm-steps"><li><b>Set quality objectives</b><small>per component</small></li><li><b>Identify &amp; assess risks</b><small>likelihood, impact, level</small></li><li><b>Design responses</b><small>policies &amp; procedures</small></li><li><b>Monitor &amp; remediate</b><small>schedules &amp; records</small></li></ol>
+<div class="sqm-cmp"><span class="b">Before: Forms 4.30, 5.10 and 6.20</span><span class="a">After: one connected screen</span></div>
+<h3 class="cs-before">Before</h3><p class="cs-p">The previous product spread one workflow over separate forms. Risks, responses and monitoring each lived in a wide table on its own page.</p>
+<div class="cb sqm-cb"><div class="cb-tabs" role="tablist" aria-label="Previous version screens">
+<button type="button" role="tab" class="cb-tab" id="sqt-0" aria-controls="sqp-0" aria-selected="true" tabindex="0">Form 4.30 Objective</button>
+<button type="button" role="tab" class="cb-tab" id="sqt-1" aria-controls="sqp-1" aria-selected="false" tabindex="-1">Form 4.30 Risks</button>
+<button type="button" role="tab" class="cb-tab" id="sqt-2" aria-controls="sqp-2" aria-selected="false" tabindex="-1">Form 5.10 Responses</button>
+<button type="button" role="tab" class="cb-tab" id="sqt-3" aria-controls="sqp-3" aria-selected="false" tabindex="-1">Form 6.20 Monitoring</button>
+</div>
+<div class="cb-panel sqm-panel" role="tabpanel" id="sqp-0" aria-labelledby="sqt-0"><figure><img src="sqm-before-objective.webp" width="1756" height="884" loading="lazy" decoding="async" alt="Previous version: Form 4.30 · Objective page"><figcaption>Form 4.30 · Objective page</figcaption></figure><div class="sqm-pain"><p class="sqm-pain-h">Pain points</p><ol><li><b>Split across sub-pages</b> Objective, quality objectives and risks sit on three separate pages, so users keep jumping back and forth.</li><li><b>Guidance hidden</b> Key guidance is collapsed in an accordion with no preview, so it is easy to miss.</li><li><b>Wasted space</b> Most of the screen is empty while the real work lives on other pages.</li></ol><p class="sqm-fix"><b>In the redesign</b> The objective, its detail and its risks share one page, with the objective tree always visible in the sidebar.</p></div></div>
+<div class="cb-panel sqm-panel" role="tabpanel" id="sqp-1" aria-labelledby="sqt-1" hidden><figure><img src="sqm-before-risks.webp" width="1756" height="884" loading="lazy" decoding="async" alt="Previous version: Form 4.30 · Identify and assess quality risks"><figcaption>Form 4.30 · Identify and assess quality risks</figcaption></figure><div class="sqm-pain"><p class="sqm-pain-h">Pain points</p><ol><li><b>Columns cut off</b> Likelihood, Impact and Quality risk level run off the right edge, so rating one risk needs sideways scrolling.</li><li><b>Tall rows</b> Long risk descriptions stretch each row; only about two risks fit on screen.</li><li><b>Broken chain</b> Responses and monitoring are linked from other forms, so risk, response and monitoring are never seen together (‘Unlinked risks (38)’).</li><li><b>No overview</b> Rows can&#x27;t be collapsed, so there is no quick overview of all risks; users scroll through long rows to find the one they need.</li><li><b>Unclear states</b> Disabled fields look almost the same as editable ones.</li></ol><p class="sqm-fix"><b>In the redesign</b> Each risk is a card with likelihood, impact and level in one row, and its responses open right underneath. Risk view collapses everything into a compact list for a quick overview.</p></div></div>
+<div class="cb-panel sqm-panel" role="tabpanel" id="sqp-2" aria-labelledby="sqt-2" hidden><figure><img src="sqm-before-responses.webp" width="1756" height="884" loading="lazy" decoding="async" alt="Previous version: Form 5.10 · Quality management policies and procedures"><figcaption>Form 5.10 · Quality management policies and procedures</figcaption></figure><div class="sqm-pain"><p class="sqm-pain-h">Pain points</p><ol><li><b>Separated from risks</b> Responses live in Form 5.10, away from the risks they are meant to address.</li><li><b>Content below the fold</b> Three stacked accordions (Guidance, How to use, Specified responses) push the table down the page.</li><li><b>Cramped text</b> Long policies are squeezed into a narrow cell with its own scrollbar.</li></ol><p class="sqm-fix"><b>In the redesign</b> Responses sit inside their risk, with Policies and Procedure side by side.</p></div></div>
+<div class="cb-panel sqm-panel" role="tabpanel" id="sqp-3" aria-labelledby="sqt-3" hidden><figure><img src="sqm-before-monitoring.webp" width="1756" height="884" loading="lazy" decoding="async" alt="Previous version: Form 6.20 · Monitoring activities"><figcaption>Form 6.20 · Monitoring activities</figcaption></figure><div class="sqm-pain"><p class="sqm-pain-h">Pain points</p><ol><li><b>Third separate form</b> Monitoring lives in Form 6.20, so a risk, its response and its monitoring are never on one screen.</li><li><b>Unstructured tracking</b> Procedures are free-text boxes with no schedule, due dates or records.</li><li><b>Locked without context</b> When someone else is editing, the Edit button just greys out next to a cramped ‘is editing’ note.</li></ol><p class="sqm-fix"><b>In the redesign</b> Monitoring activities nest under each response, with scheduling, overdue flags and records.</p></div></div>
+</div><script>(function(){var r=document.currentScript.previousElementSibling,t=[].slice.call(r.querySelectorAll(".cb-tab")),p=[].slice.call(r.querySelectorAll(".cb-panel"));function go(i,f){t.forEach(function(b,k){b.setAttribute("aria-selected",k===i);b.tabIndex=k===i?0:-1});p.forEach(function(x,k){x.hidden=k!==i});if(f)t[i].focus()}t.forEach(function(b,i){b.addEventListener("click",function(){go(i)});b.addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();go((i+(e.key==="ArrowRight"?1:t.length-1))%t.length,1)}})})})();</script>
+<h3 class="cs-after">After</h3><p class="cs-p">Each risk opens to its responses, and each response to its monitoring, all on one screen.</p>
+<div class="sqm-after">
+<figure><img src="sqm-after-connected.webp" width="1600" height="952" loading="lazy" decoding="async" alt="Redesign: One connected screen: objective tree, risk card, responses and linked tools"><figcaption>One connected screen: objective tree, risk card, responses and linked tools</figcaption></figure>
+<figure><img src="sqm-after-overview.webp" width="1600" height="952" loading="lazy" decoding="async" alt="Redesign: Risk view: every risk as a compact card with ratings in one row"><figcaption>Risk view: every risk as a compact card with ratings in one row</figcaption></figure>
+<figure><img src="sqm-after-monitor.webp" width="1600" height="952" loading="lazy" decoding="async" alt="Redesign: Monitoring nested under a response, with scheduling and dated records"><figcaption>Monitoring nested under a response, with scheduling and dated records</figcaption></figure>
+<figure><img src="sqm-after-filter.webp" width="1600" height="952" loading="lazy" decoding="async" alt="Redesign: Targeted filters by level, category and condition"><figcaption>Targeted filters by level, category and condition</figcaption></figure>
+</div><h4 class="cs-dot">What the redesign improves</h4><div class="sqm-imp">
+<article><h5>One connected workflow</h5><dl><dt class="b">Before</dt><dd>Objectives, risks, responses and monitoring were split across Forms 4.30, 5.10 and 6.20.</dd><dt class="a">After</dt><dd>Each risk opens to its responses, and each response to its monitoring, all on one screen.</dd></dl></article>
+<article><h5>Navigate by component</h5><dl><dt class="b">Before</dt><dd>Objective, quality objectives and risks sat on separate sub-pages, so users kept jumping back and forth.</dd><dt class="a">After</dt><dd>A sidebar lists every SQM component with its objectives and counts. Pick an objective to open its risks, or a component to see all its objectives.</dd></dl></article>
+<article><h5>Risk cards, not a wide table</h5><dl><dt class="b">Before</dt><dd>Likelihood, impact and risk level ran off the edge of a wide table.</dd><dt class="a">After</dt><dd>Each risk is a card with its ratings in one row and the description below, with no sideways scrolling.</dd></dl></article>
+<article><h5>Overview in one click</h5><dl><dt class="b">Before</dt><dd>Rows couldn&#x27;t be collapsed, so there was no quick overview of all risks.</dd><dt class="a">After</dt><dd>Risk, Response and Monitoring views collapse or expand the whole tree at once.</dd></dl></article>
+<article><h5>Show only what you need</h5><dl><dt class="b">Before</dt><dd>Every field sat on screen at once, making each row tall.</dd><dt class="a">After</dt><dd>Eye and comment toggles open factors, details and comments only when needed.</dd></dl></article>
+<article><h5>Common tools in context</h5><dl><dt class="b">Before</dt><dd>Tools lived in a side rail, detached from the item they belong to.</dd><dt class="a">After</dt><dd>Hover any item to add attachments, cross-references, findings, review notes or tickmarks. A green corner flags items with linked tools, even nested ones.</dd></dl></article>
+<article><h5>Structured monitoring</h5><dl><dt class="b">Before</dt><dd>Monitoring was a free-text box in a separate form.</dd><dt class="a">After</dt><dd>Monitoring activities nest under responses, with scheduling, overdue flags and dated records.</dd></dl></article>
+<article><h5>Clear view and edit modes</h5><dl><dt class="b">Before</dt><dd>Locked fields looked almost the same as editable ones.</dd><dt class="a">After</dt><dd>View mode hides editing controls entirely; sign-off icons turn solid once prepared or reviewed.</dd></dl></article>
+<article><h5>Safer deletes</h5><dl><dt class="n">New</dt><dd>Deleting shows exactly what will be removed with it, and Undo brings it back.</dd></dl></article>
+<article><h5>Targeted filters</h5><dl><dt class="n">New</dt><dd>Filter by level, category and condition, for example risks with High likelihood.</dd></dl></article>
+</div><a class="cl-btn case-live" href="https://claude.ai/artifact/UebRnFCg56xSgxkUz76TUq" target="_blank" rel="noopener">Try each improvement in the live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+</div>
+<div class="sw-panel" role="tabpanel" id="swp-tb" aria-labelledby="swt-tb" hidden>
 <section class="cs-block">
 <h3 class="cs-bar">Improve Trial Balance Upload &amp; Mapping Process</h3>
 <h4 class="cs-dot">The context</h4>
@@ -2033,7 +2148,40 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 <li>Track progress and understand when the data is ready for the next audit step.</li>
 </ul>
 </section>
-<img alt="" class="fig fig-l" decoding="async" height="822" loading="lazy" src="streamworks-4.webp" style="--nw:1238px;--nwn:1238;aspect-ratio:1238/822" width="1238"/>
+<div class="case--sqm sqm-in tb-in">
+<a class="cl-btn case-live" href="https://claude.ai/artifact/Hoh3LEKuJbh3c2xcjoU32h" target="_blank" rel="noopener">Open the live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+<p class="case-livenote">An interactive prototype of the redesign with Before, After and Improvements tabs. It uses placeholder content.</p>
+<div class="sqm-cmp"><span class="b">Before: Upload → Map</span><span class="a">After: Import → Preview → Map</span></div>
+<h3 class="cs-before">Before</h3><p class="cs-p">The old trial balance import had two steps, upload and map, with little feedback between them.</p>
+<div class="cb sqm-cb"><div class="cb-tabs" role="tablist" aria-label="Previous trial balance screens">
+<button type="button" role="tab" class="cb-tab" id="tbt-0" aria-controls="tbp-0" aria-selected="true" tabindex="0">Step 1 · Import Trial Balance</button>
+<button type="button" role="tab" class="cb-tab" id="tbt-1" aria-controls="tbp-1" aria-selected="false" tabindex="-1">Step 3 · Map Trial Balance Accounts</button>
+</div>
+<div class="cb-panel sqm-panel" role="tabpanel" id="tbp-0" aria-labelledby="tbt-0"><figure><img src="tb-before-step1.webp" width="1330" height="889" loading="lazy" decoding="async" alt="Previous version: Step 1 · Import Trial Balance"><figcaption>Step 1 · Import Trial Balance</figcaption></figure><div class="sqm-pain"><p class="sqm-pain-h">Pain points</p><ol><li><b>No way to know if a file is usable</b> Files are added as cards with only a period and dates. There is no column mapping and no “ready” status, so problems surface later.</li><li><b>Period setting hidden behind a gear</b> The period sits behind a gear icon. Dates are greyed out with no explanation of why they can’t be edited.</li><li><b>No limits or template</b> No file types, upload limit or template download, so users guess the format and fail on upload.</li><li><b>CaseWare is not discoverable</b> CaseWare files only appear once loaded. There is no clear entry point next to QuickBooks and Xero.</li><li><b>Errors are silent</b> Nothing marks which file or field failed, so users re-upload everything to find out.</li></ol><p class="sqm-fix"><b>In the redesign</b> Each file card now has column mapping, inline validation and an “Available for mapping” status. Errors highlight the exact field. Template, limits and a CaseWare picker sit beside the drop zone. A new Preview step checks balances per period before mapping.</p></div></div>
+<div class="cb-panel sqm-panel" role="tabpanel" id="tbp-1" aria-labelledby="tbt-1" hidden><figure><img src="tb-before-step3.webp" width="1246" height="832" loading="lazy" decoding="async" alt="Previous version: Step 3 · Map Trial Balance Accounts"><figcaption>Step 3 · Map Trial Balance Accounts</figcaption></figure><div class="sqm-pain"><p class="sqm-pain-h">Pain points</p><ol><li><b>One way to map</b> Only Auto Mapping (CaseWare mapping is disabled). There is no manual upload and no reuse of a previous engagement’s mapping.</li><li><b>No GIFI codes</b> Accounts can’t be given GIFI codes during mapping, so that’s a separate pass later.</li><li><b>Suggestions hidden in a side box</b> Mapping suggestions appear only after selecting one account, far from where the drop happens.</li><li><b>“No records found” when finished</b> An empty list reads like an error, not like “all accounts mapped”.</li><li><b>Easy to unmap by accident</b> An X on every row removes the mapping in one click, and the source icon doesn’t say whether AI or CaseWare mapped it.</li><li><b>No check before Finish</b> Finish is always on. Missing Net Income categories are only found after the import.</li></ol><p class="sqm-fix"><b>In the redesign</b> Three mapping methods (system, manual upload, reuse previous), a GIFI column with AI-suggested codes, clear AI badges, and an “All accounts are mapped” state. Unmapping moves into a menu or a drag back. Validation blocks Finish until Net Income categories exist and every account is mapped.</p></div></div>
+</div><script>(function(){var r=document.currentScript.previousElementSibling,t=[].slice.call(r.querySelectorAll(".cb-tab")),p=[].slice.call(r.querySelectorAll(".cb-panel"));function go(i,f){t.forEach(function(b,k){b.setAttribute("aria-selected",k===i);b.tabIndex=k===i?0:-1});p.forEach(function(x,k){x.hidden=k!==i});if(f)t[i].focus()}t.forEach(function(b,i){b.addEventListener("click",function(){go(i)});b.addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();go((i+(e.key==="ArrowRight"?1:t.length-1))%t.length,1)}})})})();</script>
+<h3 class="cs-after">After</h3><p class="cs-p">A guided three-step flow: import with column mapping and inline validation, preview balances per period, then map with three methods and a check before Finish.</p><div class="sqm-after">
+<figure><img src="tb-after-cols.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: Step 1: each file maps its columns and shows “Available for mapping”"><figcaption>Step 1: each file maps its columns and shows “Available for mapping”</figcaption></figure>
+<figure><img src="tb-after-errors.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: Step 1: errors listed under the file, with the exact fields in red"><figcaption>Step 1: errors listed under the file, with the exact fields in red</figcaption></figure>
+<figure><img src="tb-after-preview.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: Step 2: new Preview step with a total per period"><figcaption>Step 2: new Preview step with a total per period</figcaption></figure>
+<figure><img src="tb-after-auto.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: Step 3: Auto Mapping with AI badges and an “All accounts are mapped” state"><figcaption>Step 3: Auto Mapping with AI badges and an “All accounts are mapped” state</figcaption></figure>
+<figure><img src="tb-after-validate.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: Step 3: validation explains why Finish is blocked"><figcaption>Step 3: validation explains why Finish is blocked</figcaption></figure>
+<figure><img src="tb-after-result.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: Result: grouped trial balance with mapping numbers, GIFI codes and totals"><figcaption>Result: grouped trial balance with mapping numbers, GIFI codes and totals</figcaption></figure>
+</div><h4 class="cs-dot">What the redesign improves</h4><div class="sqm-imp">
+<article><h5><span class="tb-tag">Step 2</span>New Preview step</h5><dl><dt class="b">Before</dt><dd>Mapping started straight after upload. Bad balances surfaced at the end.</dd><dt class="a">After</dt><dd>Check balances per period before mapping anything.</dd></dl></article>
+<article><h5><span class="tb-tag">Step 1</span>Column mapping per file</h5><dl><dt class="b">Before</dt><dd>Only period and dates. No idea whether the file would read correctly.</dd><dt class="a">After</dt><dd>Map columns up front and see “Available for mapping”.</dd></dl></article>
+<article><h5><span class="tb-tag">Step 1</span>Errors on the exact field</h5><dl><dt class="b">Before</dt><dd>Errors were silent. Users re-uploaded everything to find the bad file.</dd><dt class="a">After</dt><dd>Fix one field, keep the rest.</dd></dl></article>
+<article><h5><span class="tb-tag">Step 1</span>Period overlap check</h5><dl><dt class="b">Before</dt><dd>Overlapping periods were accepted and double-counted.</dd><dt class="a">After</dt><dd>Caught as soon as the dates are picked.</dd></dl></article>
+<article><h5><span class="tb-tag">Step 2</span>Clean up empty accounts</h5><dl><dt class="b">Before</dt><dd>Zero-balance accounts cluttered the mapping list.</dd><dt class="a">After</dt><dd>Pick and remove before mapping.</dd></dl></article>
+<article><h5><span class="tb-tag">Step 3</span>Three ways to map</h5><dl><dt class="b">Before</dt><dd>Auto Mapping only. CaseWare mapping was disabled.</dd><dt class="a">After</dt><dd>Pick the method that fits the client.</dd></dl></article>
+<article><h5><span class="tb-tag">Step 3</span>Auto Mapping with AI badges</h5><dl><dt class="b">Before</dt><dd>Suggestions hid in a side box, one account at a time.</dd><dt class="a">After</dt><dd>One click, then review what AI placed.</dd></dl></article>
+<article><h5><span class="tb-tag">Step 3</span>GIFI codes while mapping</h5><dl><dt class="b">Before</dt><dd>GIFI codes needed a separate pass after import.</dd><dt class="a">After</dt><dd>Map and code in one place, or switch it off.</dd></dl></article>
+<article><h5><span class="tb-tag">Step 3</span>Validation before Finish</h5><dl><dt class="b">Before</dt><dd>Finish was always on. Missing categories were found after import.</dd><dt class="a">After</dt><dd>Problems are explained before you leave the step.</dd></dl></article>
+<article><h5><span class="tb-tag">Step 3</span>Reuse a previous mapping</h5><dl><dt class="b">Before</dt><dd>Every engagement was mapped from scratch.</dd><dt class="a">After</dt><dd>Start from last year’s work.</dd></dl></article>
+<article><h5><span class="tb-tag">Result</span>Mapped trial balance</h5><dl><dt class="b">Before</dt><dd>Results only showed after leaving the import.</dd><dt class="a">After</dt><dd>Balanced total and Net Income at a glance.</dd></dl></article>
+</div><a class="cl-btn case-live" href="https://claude.ai/artifact/Hoh3LEKuJbh3c2xcjoU32h" target="_blank" rel="noopener">Try each improvement in the live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+</div>
+<div class="sw-panel" role="tabpanel" id="swp-fsg" aria-labelledby="swt-fsg" hidden>
 <section class="cs-block">
 <h3 class="cs-bar">Improve Financial Statement Generator</h3>
 <h4 class="cs-dot">The context</h4>
@@ -2059,10 +2207,34 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 <li>Preview and export finalized financial statements while preserving document formatting.</li>
 </ul>
 </section>
-<h3 class="cs-before">Before</h3>
-<img alt="" class="fig fig-l" decoding="async" height="692" loading="lazy" src="streamworks-5.webp" style="--nw:1302px;--nwn:1302;aspect-ratio:1302/692" width="1302"/>
-<h3 class="cs-after">After</h3>
-<div class="cs-grid2"><img alt="" class="fig fig-l" decoding="async" height="400" loading="lazy" src="streamworks-6.webp" style="--nw:586px;--nwn:586;aspect-ratio:586/400" width="586"/><img alt="" class="fig fig-l" decoding="async" height="398" loading="lazy" src="streamworks-7.webp" style="--nw:586px;--nwn:586;aspect-ratio:586/398" width="586"/><img alt="" class="fig fig-l" decoding="async" height="400" loading="lazy" src="streamworks-8.webp" style="--nw:586px;--nwn:586;aspect-ratio:586/400" width="586"/><img alt="" class="fig fig-l" decoding="async" height="401" loading="lazy" src="streamworks-9.webp" style="--nw:586px;--nwn:586;aspect-ratio:586/401" width="586"/></div>
+<div class="case--sqm sqm-in tb-in">
+<a class="cl-btn case-live" href="https://claude.ai/artifact/3i4tFhSeadU8TwHTdnjDzv" target="_blank" rel="noopener">Open the live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+<p class="case-livenote">An interactive prototype of the redesigned editor with Before, After and Improvements tabs. It uses placeholder content.</p>
+<div class="sqm-cmp"><span class="b">Before: grid editor + Print Preview</span><span class="a">After: edit on the printed page</span></div>
+<h3 class="cs-before">Before</h3><p class="cs-p">The old financial statement screen edited figures in a grid and showed the printed result only in a preview.</p>
+<div class="sqm-panel"><figure><img src="fsg-before-editor.webp" width="1059" height="571" loading="lazy" decoding="async" alt="Old editor: Statement of Earning and Deficit"><figcaption>Old editor · Statement of Earning and Deficit</figcaption></figure><div class="sqm-pain"><p class="sqm-pain-h">Pain points</p><ol><li><b>Pages listed as text only</b> The page list shows names only. With no previews or page counts, users open each page to find what they need.</li><li><b>Editing is a separate data grid</b> Statements are edited in a grid with a ruler and an “Edit Area” mode, not on the page as it will print. Print Preview is the only way to check the result.</li><li><b>No formatting tools</b> Fonts, text colors and the report theme can’t be changed. Layout choices hide behind Display Options.</li><li><b>Notes aren’t connected</b> Every row has an info icon, but nothing links a statement line to its note. Notes live on a separate page.</li><li><b>“LOCKED” says nothing more</b> A full-width banner says the statements are locked, but not who signed off or how to unlock.</li><li><b>Actions hidden in one menu</b> Print, export and send are tucked into a single Action dropdown.</li></ol><p class="sqm-fix"><b>In the redesign</b> Edit right on the printed page, with live page thumbnails. A full toolbar covers fonts, colors, a report theme, alignment and tables. Statement lines link to numbered notes. Sign-offs sit next to the lock, and View, Send, Export and Print stay one click away.</p></div></div>
+<h3 class="cs-after">After</h3><p class="cs-p">A document-centric editor: what you edit is what prints.</p><div class="sqm-after">
+<figure><img src="fsg-after-wysiwyg.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: Edit right on the page: the selected text box is outlined, with live thumbnails on the left"><figcaption>Edit right on the page: the selected text box is outlined, with live thumbnails on the left</figcaption></figure>
+<figure><img src="fsg-after-fonts.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: Font list previews each typeface in its own style"><figcaption>Font list previews each typeface in its own style</figcaption></figure>
+<figure><img src="fsg-after-toc.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: One theme color recolors the report; the table of contents builds itself"><figcaption>One theme color recolors the report; the table of contents builds itself</figcaption></figure>
+<figure><img src="fsg-after-statement.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: Balance Sheet built from trial balance lines, with Insert TB / Edit TB and linked notes"><figcaption>Balance Sheet built from trial balance lines, with Insert TB / Edit TB and linked notes</figcaption></figure>
+<figure><img src="fsg-after-notes.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: Toolbar on every note, with a TB table inside a note"><figcaption>Toolbar on every note, with a TB table inside a note</figcaption></figure>
+<figure><img src="fsg-after-pages.webp" width="1600" height="955" loading="lazy" decoding="async" alt="Redesign: Page tools in the page header; sign-offs sit next to the lock"><figcaption>Page tools in the page header; sign-offs sit next to the lock</figcaption></figure>
+</div><h4 class="cs-dot">What the redesign improves</h4><div class="sqm-imp">
+<article><h5><span class="tb-tag">Navigation</span>Live page thumbnails</h5><dl><dt class="b">Before</dt><dd>Pages were listed as names only.</dd><dt class="a">After</dt><dd>See and jump to any page at a glance.</dd></dl></article>
+<article><h5><span class="tb-tag">Editing</span>Edit right on the page</h5><dl><dt class="b">Before</dt><dd>Figures were edited in a grid with a ruler; Print Preview showed the result.</dd><dt class="a">After</dt><dd>What you edit is what prints.</dd></dl></article>
+<article><h5><span class="tb-tag">Formatting</span>Fonts shown in their own style</h5><dl><dt class="b">Before</dt><dd>No font or size controls.</dd><dt class="a">After</dt><dd>Pick a typeface by how it looks.</dd></dl></article>
+<article><h5><span class="tb-tag">Formatting</span>One theme color for the report</h5><dl><dt class="b">Before</dt><dd>Report colors were fixed.</dd><dt class="a">After</dt><dd>Match the firm’s brand in one step.</dd></dl></article>
+<article><h5><span class="tb-tag">Pages</span>Table of content builds itself</h5><dl><dt class="b">Before</dt><dd>The TOC was maintained by hand.</dd><dt class="a">After</dt><dd>Always in sync with the report.</dd></dl></article>
+<article><h5><span class="tb-tag">Pages</span>Page tools where you work</h5><dl><dt class="b">Before</dt><dd>Page changes needed the Action menu.</dd><dt class="a">After</dt><dd>One click on the page itself.</dd></dl></article>
+<article><h5><span class="tb-tag">Statements</span>Insert and edit TB tables</h5><dl><dt class="b">Before</dt><dd>Tables were rebuilt in the grid editor.</dd><dt class="a">After</dt><dd>Figures stay tied to the trial balance.</dd></dl></article>
+<article><h5><span class="tb-tag">Notes</span>Statement lines link to notes</h5><dl><dt class="b">Before</dt><dd>Info icons on every row, but no link to the notes.</dd><dt class="a">After</dt><dd>Readers find the detail behind a figure.</dd></dl></article>
+<article><h5><span class="tb-tag">Notes</span>Toolbar on every note</h5><dl><dt class="b">Before</dt><dd>Notes were plain text on a separate page.</dd><dt class="a">After</dt><dd>Notes are managed where they’re written.</dd></dl></article>
+<article><h5><span class="tb-tag">Review</span>Sign-offs next to the lock</h5><dl><dt class="b">Before</dt><dd>A “LOCKED” banner with no detail.</dd><dt class="a">After</dt><dd>See who signed off and why it’s locked.</dd></dl></article>
+<article><h5><span class="tb-tag">Review</span>Actions always in reach</h5><dl><dt class="b">Before</dt><dd>All actions hid in one Action dropdown.</dd><dt class="a">After</dt><dd>One click, no menu.</dd></dl></article>
+</div><a class="cl-btn case-live" href="https://claude.ai/artifact/3i4tFhSeadU8TwHTdnjDzv" target="_blank" rel="noopener">Try each improvement in the live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+</div>
+</div><script>(function(){var r=document.currentScript.previousElementSibling,t=[].slice.call(r.querySelectorAll(".sw-tab")),p=[].slice.call(r.querySelectorAll(".sw-panel"));function go(i,f){t.forEach(function(b,k){b.setAttribute("aria-selected",k===i);b.tabIndex=k===i?0:-1});p.forEach(function(x,k){x.hidden=k!==i});if(f)t[i].focus();var y=r.getBoundingClientRect().top;if(y<0)r.scrollIntoView({block:"start"})}t.forEach(function(b,i){b.addEventListener("click",function(){go(i)});b.addEventListener("keydown",function(e){if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();go((i+(e.key==="ArrowRight"?1:t.length-1))%t.length,1)}})})})();</script>
 </div>
 </div>
     </section>
@@ -2356,7 +2528,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
       <h2 class="sr">AI platform — Ayita and PAMOLA</h2>
       <div class="cs"><div class="cs-col cs-top cs-article" style="--dot:#7b61ff">
 <h3 class="cs-dot cs-title">Ayita - AI-Powered Conversational Platform (Training AI modal)</h3>
-<img alt="" class="fig cs-logo" decoding="async" height="48" loading="lazy" src="ai-0.webp" style="--nw:90px;--nwn:90;aspect-ratio:90/48" width="90"/>
+
 <h4 class="cs-h4">PROJECT OVERVIEW</h4>
 <p class="cs-p">Ayita is an AI-powered platform that integrates conversational AI, personalized virtual assistants, and AI model management into one environment.</p>
 <p class="cs-p">The platform enables users to interact with AI assistants, manage conversations, and configure AI models through a dedicated Lab environment.</p>
@@ -2405,7 +2577,6 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 <h3 class="cs-dot cs-title cs-gap">PAMOLA - Privacy Engineering Studio</h3>
 <div class="cs-split">
 <p class="cs-p"><strong>AI-powered Data Privacy Platform | Product Thinking | UX Strategy | UX/UI Design</strong></p>
-<img alt="" class="fig cs-logo" decoding="async" height="72" loading="lazy" src="ai-5.webp" style="--nw:63px;--nwn:63;aspect-ratio:63/72" width="63"/>
 </div>
 <h4 class="cs-h4">Project Overview</h4>
 <p class="cs-p">PAMOLA is an AI-powered privacy engineering platform that helps enterprises transform sensitive data into privacy-protected, AI-ready data while providing measurable risk assessments and audit-ready evidence.</p>
@@ -2466,7 +2637,6 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 <span aria-hidden="true" class="cs-bullet" style="--dot:rgb(232, 144, 32)"></span>
 <p class="[word-break:break-word] flex-[1_0_0] font-bold leading-[32px] min-w-px not-italic relative text-[20px] text-[color:var(--white,white)]">GRFN - Meditation &amp; Wellness Music App</p>
 </div>
-<img alt="" class="fig flex-col relative shrink-0" decoding="async" height="138" loading="lazy" src="apps-1.webp" style="--nw:119px;--nwn:119;aspect-ratio:119/138;width:119px;" width="119"/>
 <div class="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-center not-italic px-[8px] relative shrink-0 text-[color:var(--white,white)] w-full">
 <p class="font-bold leading-[32px] relative shrink-0 text-[20px] w-full">
               PROJECT OVERVIEW
@@ -2570,7 +2740,6 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 <span aria-hidden="true" class="cs-bullet" style="--dot:rgb(40, 152, 240)"></span>
 <p class="[word-break:break-word] flex-[1_0_0] font-bold leading-[32px] min-w-px not-italic relative text-[20px] text-[color:var(--white,white)]">SOM - Food Ordering &amp; Delivery App</p>
 </div>
-<img alt="" class="icon relative shrink-0" decoding="async" height="85" loading="lazy" src="apps-29.webp" style="--nw:90px;--nwn:90;aspect-ratio:90/85;width:90px;" width="90"/>
 <div class="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-center not-italic px-[8px] relative shrink-0 text-[color:var(--white,white)] w-full">
 <p class="font-bold leading-[32px] relative shrink-0 text-[20px] w-full">
             PROJECT OVERVIEW
