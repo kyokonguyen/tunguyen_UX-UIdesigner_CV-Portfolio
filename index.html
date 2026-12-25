@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tu Cam’s Portfolio</title>
+<title>Tu’s Portfolio</title>
 <meta name="description" content="Tu Cam — UX/UI & Graphic Designer. Audit, AI and blockchain platforms, websites, apps, logos, branding, videos and design systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -3019,14 +3019,14 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
     const cv = document.getElementById('cv');
     if (id === 'cv') {
       home.hidden = true; book.hidden = true; cv.hidden = false;
-      document.title = 'CV — Tu Cam Nguyen'; window.scrollTo(0, 0); return;
+      document.title = 'Tu’s Portfolio · CV'; window.scrollTo(0, 0); return;
     }
     cv.hidden = true;
     if (!view) {
       home.hidden = false; book.hidden = true;
       const av = document.getElementById('avatar-vid');
       
-      document.title = 'Tu Cam’s Portfolio';
+      document.title = 'Tu’s Portfolio';
       fit(); window.scrollTo(0, 0); return;
     }
     home.hidden = true; book.hidden = false;
@@ -3040,7 +3040,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
       }
       else a.removeAttribute('aria-current');
     }
-    document.title = (titles[id] || 'Portfolio') + ' — Tu Cam';
+    document.title = 'Tu’s Portfolio' + (titles[id] ? ' · ' + titles[id] : '');
     window.scrollTo(0, 0);
   };
   const side = document.querySelector('.side'), mBtn = document.getElementById('m-menu');
