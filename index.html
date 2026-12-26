@@ -3708,6 +3708,11 @@ body.rw-has-launch .top{bottom:calc(var(--rw-lh,44px) + 40px)}
 .side-cv svg,.m-cv svg{color:currentColor;stroke:currentColor}
 .side-cv:hover,.m-cv:hover,.side-cv:focus-visible,.m-cv:focus-visible{background-color:rgba(95,224,214,.12)!important;color:#8ff5ee!important;border-color:#8ff5ee!important}
 .side-cv:active,.m-cv:active{background-color:rgba(95,224,214,.2)!important}
+/* VIEW MY CV: same gradient stroke as the CV role cards */
+.side-cv,.m-cv{position:relative;border-color:transparent!important;isolation:isolate}
+.side-cv::after,.m-cv::after{content:"";position:absolute;inset:-1.5px;border-radius:inherit;padding:1.5px;background:linear-gradient(135deg,#11726f 0%,#1cd3cd 55%,#11726f 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;transition:filter .25s ease}
+.side-cv:hover::after,.m-cv:hover::after,.side-cv:focus-visible::after,.m-cv:focus-visible::after{filter:brightness(1.35)}
+.side-cv:hover,.m-cv:hover,.side-cv:focus-visible,.m-cv:focus-visible{border-color:transparent!important}
 </style>
 <script id="rw-js">/* Research widget — "What makes a Product Designer stand out?"
    Backend: Google Apps Script web app (see research-apps-script.gs).
