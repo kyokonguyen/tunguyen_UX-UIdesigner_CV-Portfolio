@@ -448,7 +448,7 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 .h2-scenebox{position:absolute;inset:0;overflow:hidden;z-index:0;pointer-events:none}
 .h2-scene{position:absolute;bottom:0;aspect-ratio:1752/897}
 .h2-scene-bg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.h2-scene-shade{position:absolute;inset:0;z-index:1;background:radial-gradient(9% 1.6% at 61% 80.6%,rgba(0,0,0,.55),transparent),radial-gradient(5% 1.3% at 47.5% 80.6%,rgba(0,0,0,.5),transparent),radial-gradient(5.5% 1.4% at 39.5% 90.9%,rgba(0,0,0,.55),transparent)}
+.h2-scene-shade{position:absolute;inset:0;z-index:1;background:radial-gradient(9% 1.6% at 61% 80.6%,rgba(0,0,0,.55),transparent),radial-gradient(11% 2% at 43.5% 91%,rgba(0,0,0,.6),transparent),radial-gradient(4% 3% at 51.5% 87%,rgba(0,0,0,.35),transparent)}
 .h2-scenebox.is-small .h2-scene-bg{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%);mask-image:linear-gradient(180deg,transparent 0,#000 14%)}
 .h2-scene .h2-stage{position:absolute!important;left:27.57%!important;top:26.2%!important;right:auto!important;bottom:auto!important;width:46.63%!important;height:auto;aspect-ratio:1724/1288;z-index:2;-webkit-mask-image:none!important;mask-image:none!important}
 .h2-scene .h2-ly-steps,.h2-scene .h2-wall,.h2-scene .h2-bg{display:none!important}
@@ -460,6 +460,14 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
   .h2-scenebox::before{background:linear-gradient(180deg,#0c0c0e 0,rgba(12,12,14,0) 14%)}
   .h2-scenebox::after{display:none}
 }
+
+/* ===== animated Tu Cam (frame sequence) sitting on the lower step ===== */
+.h2-scene .h2-who{display:none!important}
+.h2-tu{position:absolute;left:32.82%;top:44.82%;width:19.29%;height:46.82%;z-index:3}
+.h2-tu-in{position:absolute;inset:0;transform-origin:60% 98%}
+.h2-tuf{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity var(--fd,.28s) ease-in-out;-webkit-user-select:none;user-select:none}
+.h2-tuf.on{opacity:1}
+@media (prefers-reduced-motion:no-preference){.h2-tu-in{animation:h2-breathe 5.5s ease-in-out infinite}}
 /* ---------- Case-study content (rebuilt from Figma) ---------- */
 .content{container:cs/inline-size}
 .cs{width:100%;max-width:1302px;list-style-type:none;overflow-wrap:break-word;font-size:16px;line-height:1.6}
@@ -1516,7 +1524,7 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 <body>
 
 <main class="welcome h2" id="home">
-  <div class="h2-scenebox" aria-hidden="true"><div class="h2-scene"><img class="h2-scene-bg" src="hero-bg.webp" srcset="hero-bg-sm.webp 1100w, hero-bg.webp 1752w" sizes="(max-width:900px) 1100px, 1752px" width="1752" height="897" alt="" decoding="async" fetchpriority="high"><div class="h2-scene-shade"></div><div class="h2-stage"><svg class="h2-bg" viewBox="0 0 1724 1288" preserveAspectRatio="xMidYMid meet" aria-hidden="true"> <defs> <linearGradient id="h2c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a4d8cf"/><stop offset=".45" stop-color="#6fa8a1"/><stop offset="1" stop-color="#4c7a76"/></linearGradient> <linearGradient id="h2b" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3f3ee"/><stop offset="1" stop-color="#86d8cf"/></linearGradient> <linearGradient id="h2p" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#a6e3dc"/><stop offset=".55" stop-color="#7fcac2"/><stop offset="1" stop-color="#5aa8a0"/></linearGradient> <linearGradient id="h2ps" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b7473"/><stop offset="1" stop-color="#2f4b4a"/></linearGradient> <linearGradient id="h2tf" gradientUnits="userSpaceOnUse" x1="40" y1="15" x2="80" y2="155"><stop offset="0" stop-color="#b2e3dc"/><stop offset=".5" stop-color="#93c9c1"/><stop offset="1" stop-color="#78b1a9"/></linearGradient> <linearGradient id="h2ts" gradientUnits="userSpaceOnUse" x1="30" y1="20" x2="140" y2="160"><stop offset="0" stop-color="#3a5a54"/><stop offset="1" stop-color="#1b2c29"/></linearGradient> <filter id="h2soft" filterUnits="userSpaceOnUse" x="-40" y="-40" width="260" height="260"><feGaussianBlur stdDeviation="18"/></filter> <g id="h2tu" fill="none" stroke-linecap="round" stroke-width="26"><path d="M34 32H117"/><path d="M75.5 32V107"/><path d="M36 79V108.5A39.5 39.5 0 0 0 115 108.5"/><path d="M108 81L121 67"/></g><g id="h2tuh" fill="none" stroke-linecap="round" stroke-width="7"><path d="M36 28H115"/><path d="M71.5 34V104"/><path d="M32 80V108.5A43 43 0 0 0 44 138"/><path d="M106 79L118 66"/></g><filter id="h2hl" filterUnits="userSpaceOnUse" x="-40" y="-40" width="260" height="260"><feGaussianBlur stdDeviation="2.2"/></filter> </defs>   <g class="h2-sh-prism"> <polygon points="1203,687 1500,800 1497,1019 990,1019 1000,930" fill="url(#h2p)"/> <polygon points="1500,800 1560,818 1556,1019 1497,1019" fill="url(#h2ps)"/> </g> </svg>
+  <div class="h2-scenebox" aria-hidden="true"><div class="h2-scene"><img class="h2-scene-bg" src="hero-bg.webp" srcset="hero-bg-sm.webp 1100w, hero-bg.webp 1752w" sizes="(max-width:900px) 1100px, 1752px" width="1752" height="897" alt="" decoding="async" fetchpriority="high"><div class="h2-scene-shade"></div><div class="h2-tu" aria-hidden="true"><div class="h2-tu-in"><img class="h2-tuf on" data-k="b1" src="tu-b1.webp" width="579" height="720" alt="" decoding="async" fetchpriority="high"><img class="h2-tuf" data-k="b2" data-src="tu-b2.webp" width="579" height="720" alt="" decoding="async"><img class="h2-tuf" data-k="b3" data-src="tu-b3.webp" width="579" height="720" alt="" decoding="async"><img class="h2-tuf" data-k="b4" data-src="tu-b4.webp" width="579" height="720" alt="" decoding="async"><img class="h2-tuf" data-k="s1" data-src="tu-s1.webp" width="579" height="720" alt="" decoding="async"><img class="h2-tuf" data-k="s2" data-src="tu-s2.webp" width="579" height="720" alt="" decoding="async"><img class="h2-tuf" data-k="s3" data-src="tu-s3.webp" width="579" height="720" alt="" decoding="async"><img class="h2-tuf" data-k="s4" data-src="tu-s4.webp" width="579" height="720" alt="" decoding="async"><img class="h2-tuf" data-k="s5" data-src="tu-s5.webp" width="579" height="720" alt="" decoding="async"><img class="h2-tuf" data-k="s6" data-src="tu-s6.webp" width="579" height="720" alt="" decoding="async"></div></div><div class="h2-stage"><svg class="h2-bg" viewBox="0 0 1724 1288" preserveAspectRatio="xMidYMid meet" aria-hidden="true"> <defs> <linearGradient id="h2c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a4d8cf"/><stop offset=".45" stop-color="#6fa8a1"/><stop offset="1" stop-color="#4c7a76"/></linearGradient> <linearGradient id="h2b" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3f3ee"/><stop offset="1" stop-color="#86d8cf"/></linearGradient> <linearGradient id="h2p" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#a6e3dc"/><stop offset=".55" stop-color="#7fcac2"/><stop offset="1" stop-color="#5aa8a0"/></linearGradient> <linearGradient id="h2ps" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b7473"/><stop offset="1" stop-color="#2f4b4a"/></linearGradient> <linearGradient id="h2tf" gradientUnits="userSpaceOnUse" x1="40" y1="15" x2="80" y2="155"><stop offset="0" stop-color="#b2e3dc"/><stop offset=".5" stop-color="#93c9c1"/><stop offset="1" stop-color="#78b1a9"/></linearGradient> <linearGradient id="h2ts" gradientUnits="userSpaceOnUse" x1="30" y1="20" x2="140" y2="160"><stop offset="0" stop-color="#3a5a54"/><stop offset="1" stop-color="#1b2c29"/></linearGradient> <filter id="h2soft" filterUnits="userSpaceOnUse" x="-40" y="-40" width="260" height="260"><feGaussianBlur stdDeviation="18"/></filter> <g id="h2tu" fill="none" stroke-linecap="round" stroke-width="26"><path d="M34 32H117"/><path d="M75.5 32V107"/><path d="M36 79V108.5A39.5 39.5 0 0 0 115 108.5"/><path d="M108 81L121 67"/></g><g id="h2tuh" fill="none" stroke-linecap="round" stroke-width="7"><path d="M36 28H115"/><path d="M71.5 34V104"/><path d="M32 80V108.5A43 43 0 0 0 44 138"/><path d="M106 79L118 66"/></g><filter id="h2hl" filterUnits="userSpaceOnUse" x="-40" y="-40" width="260" height="260"><feGaussianBlur stdDeviation="2.2"/></filter> </defs>   <g class="h2-sh-prism"> <polygon points="1203,687 1500,800 1497,1019 990,1019 1000,930" fill="url(#h2p)"/> <polygon points="1500,800 1560,818 1556,1019 1497,1019" fill="url(#h2ps)"/> </g> </svg>
 <img class="h2-ly h2-wall" src="hero-wall.webp?v=2" style="left:11.253%;top:0%;width:88.747%;height:88.587%" width="1530" height="1141" alt="" decoding="async"><img class="h2-ly h2-ly-steps" src="hero-steps.webp" style="left:0.0%;top:78.882%;width:100.0%;height:21.118%" width="1724" height="272" alt="" decoding="async"><div class="h2-who"><img class="h2-ly h2-ly-girl" src="hero-girl.webp?v=5" style="left:15.777%;top:16.227%;width:71.636%;height:79.425%" width="1235" height="1023" alt="" decoding="async" fetchpriority="high"></div><div class="h2-kitty"><img class="h2-ly h2-ly-cat" src="hero-cat.webp?v=2" style="left:55.271%;top:60.137%;width:33.077%;height:20.376%" width="528" height="243" alt="" decoding="async"></div><span class="h2-z"><i>z</i><i>z</i><i>Z</i></span></div></div></div>
   <header class="h2-top">
     <nav class="h2-topcats" aria-label="What I do">
@@ -3420,7 +3428,7 @@ if(document.fonts)document.fonts.ready.then(fit);setTimeout(fit,60);setTimeout(f
 </script>
 <script>
 (()=>{const h=document.querySelector('.h2'),box=document.querySelector('.h2-scenebox'),sc=document.querySelector('.h2-scene');if(!h||!box||!sc)return;
-const BW=1752,BH=897,FEET=.349,CATR=.69,MID=.52;
+const BW=1752,BH=897,FEET=.332,CATR=.69,MID=.52;
 const fit=()=>{if(h.closest('[hidden]'))return;const bw=box.clientWidth,bh=box.clientHeight;if(!bh)return;
   let s=bh/BH,sw=BW*s,L,sh=bh;
   if(innerWidth<=900){L=bw/2-MID*sw;box.classList.remove('is-small');}
@@ -3434,6 +3442,23 @@ const fit=()=>{if(h.closest('[hidden]'))return;const bw=box.clientWidth,bh=box.c
     box.style.setProperty('--shade-b',Math.round(L+FEET*sw-8)+'px');}
   sc.style.width=sw+'px';sc.style.height=sh+'px';sc.style.left=Math.round(L)+'px';};
 addEventListener('resize',fit);addEventListener('hashchange',()=>setTimeout(fit,60));if(document.fonts)document.fonts.ready.then(fit);fit();setTimeout(fit,300);setTimeout(fit,1200);})();
+</script>
+<script>
+(()=>{const box=document.querySelector('.h2-tu');if(!box)return;const F={};box.querySelectorAll('.h2-tuf').forEach(i=>F[i.dataset.k]=i);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+// [frame, hold ms, fade ms]
+const T=[['b1',2200,700],['b4',1500,700],['b2',1500,700],['b3',1500,700],['b1',1300,700],
+ ['s1',500,300],['s2',1300,260],['s3',600,240],['s4',700,240],['s5',1200,240],['s6',1500,200],['s5',500,200],['s2',800,260],['s1',500,280]];
+let i=0,cur=F.b1,timer=0,started=false;
+const load=()=>Object.values(F).forEach(im=>{if(im.dataset.src){im.src=im.dataset.src;im.removeAttribute('data-src');}});
+const ready=()=>Object.values(F).every(im=>im.complete&&im.naturalWidth);
+const step=()=>{const [k,hold,fd]=T[i];const nx=F[k];
+  if(nx!==cur){nx.style.setProperty('--fd',fd+'ms');cur.style.setProperty('--fd',fd+'ms');nx.classList.add('on');const prev=cur;setTimeout(()=>{if(prev!==cur)prev.classList.remove('on');},fd);cur=nx;}
+  i=(i+1)%T.length;timer=setTimeout(step,hold);};
+const go=()=>{if(started)return;if(!ready()){setTimeout(go,300);return;}started=true;timer=setTimeout(step,1600);};
+const vis=()=>{if(document.hidden){clearTimeout(timer);started=false;}else go();};
+addEventListener('load',()=>{load();go();});document.addEventListener('visibilitychange',vis);
+if(document.readyState==='complete'){load();go();}})();
 </script>
 <style id="rw-css">/* ===== Research widget (rw-) ===== */
 .rw{--rw-bg:#232326;--rw-bg2:#2a2a2e;--rw-line:#38383e;--rw-line2:#4a4a52;--rw-text:#f4f4f5;--rw-soft:#b4b4bb;--rw-mute:#8c8c94;--rw-acc:var(--teal,#1cd3cd);--rw-acc-ink:#04201f;--rw-acc-bg:rgba(28,211,205,.1);--rw-err:#ff8a8a;
