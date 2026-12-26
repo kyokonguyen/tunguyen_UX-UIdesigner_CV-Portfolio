@@ -203,7 +203,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
 @media (prefers-reduced-motion:reduce){.logo-anim *{animation:none!important;stroke-dashoffset:0!important}}
 
 /* ===== Home v2 ===== */
-.h2{align-items:stretch!important;justify-content:flex-start!important;gap:0!important;--h2bg:#121212;--cream:#f4eddc;--tl:#5fe0d6;position:relative;min-height:100vh;min-height:100svh;background:var(--h2bg);color:#fff;overflow:hidden;display:flex;flex-direction:column;padding:0!important;font-family:Inter,system-ui,sans-serif}
+.h2{align-items:stretch!important;justify-content:flex-start!important;gap:0!important;--h2bg:#121212;--cream:#f4eddc;--tl:#1cd3cd;position:relative;min-height:100vh;min-height:100svh;background:var(--h2bg);color:#fff;overflow:hidden;display:flex;flex-direction:column;padding:0!important;font-family:Inter,system-ui,sans-serif}
 .h2-top{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(16px,2.2vw,30px) clamp(20px,2.7vw,52px)}
 .h2-brand{display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none;font-weight:700;font-size:clamp(16px,1.35vw,24px);letter-spacing:-.01em}
 .h2-mark{width:clamp(40px,3.2vw,60px);height:auto;flex:none}
@@ -553,6 +553,10 @@ html,body{background:#191919!important}
 /* elements that still carried the old page colour */
 html body .cb-tabs,html body .sw-tabs{background:#191919!important}
 html body .cv-bar,html body .cvs-contact-band,html body .bg-\[\#1e1e1e\]{background-color:#191919!important}
+
+/* cover teal = portfolio brand teal */
+.h2 .h2-spark,.h2 .h2-brush path{stroke:#1cd3cd!important}
+.h2-btn-line{color:#1cd3cd!important}
 /* ---------- Case-study content (rebuilt from Figma) ---------- */
 .content{container:cs/inline-size}
 .cs{width:100%;max-width:1302px;list-style-type:none;overflow-wrap:break-word;font-size:16px;line-height:1.6}
