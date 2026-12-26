@@ -3450,7 +3450,7 @@ if(document.fonts)document.fonts.ready.then(fit);setTimeout(fit,60);setTimeout(f
 (()=>{const h=document.querySelector('.h2'),box=document.querySelector('.h2-scenebox'),sc=document.querySelector('.h2-scene');if(!h||!box||!sc)return;
 const BW=1752,BH=840,FEET=.38,CATR=.725,MID=.552;
 const fit=()=>{if(h.closest('[hidden]'))return;const bw=box.clientWidth,bh=box.clientHeight;if(!bh)return;
-  const K=innerWidth>900?.9:1;let s=bh*K/BH,sw=BW*s,L,sh=bh*K;
+  const K=innerWidth>900?.8:1;let s=bh*K/BH,sw=BW*s,L,sh=bh*K;
   if(innerWidth<=900){L=bw/2-MID*sw;box.classList.remove('is-small');}
   else{const hr=box.getBoundingClientRect();let R=0;document.querySelectorAll('.h2-tag,.h2-l2,.h2-l1').forEach(el=>{const rg=document.createRange();rg.selectNodeContents(el);R=Math.max(R,rg.getBoundingClientRect().right-hr.left);});
     const start=R+260,room=bw-12-start, maxW=room/(CATR-FEET);
