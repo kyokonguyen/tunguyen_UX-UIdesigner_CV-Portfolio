@@ -3480,7 +3480,7 @@ addEventListener('load',()=>{load();go();});document.addEventListener('visibilit
 if(document.readyState==='complete'){load();go();}})();
 </script>
 <script>(()=>{const t=document.querySelector('.h2-tag'),b=t&&t.querySelector('.h2-brush');if(!b)return;
-const c=()=>{const rg=document.createRange();rg.setStart(t.firstChild,0);rg.setEndBefore(b);const rs=[...rg.getClientRects()];if(!rs.length)return;const L=Math.min(...rs.map(r=>r.left)),R=Math.max(...rs.map(r=>r.right)),tr=t.getBoundingClientRect();b.style.setProperty('left',(R-b.getBoundingClientRect().width/2-tr.left)+'px','important');};
+const c=()=>{const rg=document.createRange();rg.setStart(t.firstChild,0);rg.setEndBefore(b);const rs=[...rg.getClientRects()];if(!rs.length)return;const L=Math.min(...rs.map(r=>r.left)),R=Math.max(...rs.map(r=>r.right)),tr=t.getBoundingClientRect();b.style.setProperty('left',(R-b.getBoundingClientRect().width/2-tr.left+(innerWidth>900?40:0))+'px','important');};
 addEventListener('resize',c);addEventListener('hashchange',()=>setTimeout(c,60));if(document.fonts)document.fonts.ready.then(c);c();setTimeout(c,800);})();</script>
 <style id="rw-css">/* ===== Research widget (rw-) ===== */
 .rw{--rw-bg:#232326;--rw-bg2:#2a2a2e;--rw-line:#38383e;--rw-line2:#4a4a52;--rw-text:#f4f4f5;--rw-soft:#b4b4bb;--rw-mute:#8c8c94;--rw-acc:var(--teal,#1cd3cd);--rw-acc-ink:#04201f;--rw-acc-bg:rgba(28,211,205,.1);--rw-err:#ff8a8a;
