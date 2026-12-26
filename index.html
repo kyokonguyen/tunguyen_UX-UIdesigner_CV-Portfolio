@@ -3703,6 +3703,11 @@ body.rw-has-launch .top{bottom:calc(var(--rw-lh,44px) + 40px)}
 .rw-headline>.rw-mark-head{flex:none;margin:0!important;height:var(--rw-hh,40px)!important;width:calc(var(--rw-hh,40px) * .889)!important}
 .rw-headline>.rw-mark-head svg{width:100%!important;height:100%!important;display:block}
 .rw-burst{filter:none!important}
+/* VIEW MY CV (sidebar + mobile menu): outline button — teal border, no fill; soft teal tint on hover */
+.side-cv,.m-cv{background:transparent!important;background-image:none!important;color:#5fe0d6!important;text-shadow:none!important;border:1.5px solid #5fe0d6!important;box-shadow:none!important;transition:background-color .25s ease,color .25s ease,border-color .25s ease!important}
+.side-cv svg,.m-cv svg{color:currentColor;stroke:currentColor}
+.side-cv:hover,.m-cv:hover,.side-cv:focus-visible,.m-cv:focus-visible{background-color:rgba(95,224,214,.12)!important;color:#8ff5ee!important;border-color:#8ff5ee!important}
+.side-cv:active,.m-cv:active{background-color:rgba(95,224,214,.2)!important}
 </style>
 <script id="rw-js">/* Research widget — "What makes a Product Designer stand out?"
    Backend: Google Apps Script web app (see research-apps-script.gs).
