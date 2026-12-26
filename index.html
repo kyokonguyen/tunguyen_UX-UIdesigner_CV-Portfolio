@@ -3688,6 +3688,10 @@ body.rw-has-launch .top{bottom:calc(var(--rw-lh,44px) + 40px)}
   .rw-launch.rw-is-open .rw-hook h2{padding-right:0!important}
   .rw-launch.rw-is-open .rw-hook .rw-kicker{padding-right:44px}
 }
+/* wider + more see-through form/snapshot panel (desktop & tablet) */
+@media (min-width:601px){.rw-panel{width:min(680px,calc(100vw - 48px))!important}}
+@media (min-width:901px){.rw-panel{width:min(680px,calc(100vw - 400px))!important}}
+@media (min-width:601px){.rw-panel{background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .05 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"),linear-gradient(180deg,rgba(255,255,255,.06) 0%,rgba(255,255,255,.015) 30%,rgba(255,255,255,0) 100%),linear-gradient(170deg,rgba(20,22,22,.44),rgba(8,9,9,.54))!important;-webkit-backdrop-filter:blur(30px) saturate(150%)!important;backdrop-filter:blur(30px) saturate(150%)!important}}
 </style>
 <script id="rw-js">/* Research widget — "What makes a Product Designer stand out?"
    Backend: Google Apps Script web app (see research-apps-script.gs).
