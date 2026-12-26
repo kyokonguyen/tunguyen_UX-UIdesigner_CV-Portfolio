@@ -3698,6 +3698,10 @@ body.rw-has-launch .top{bottom:calc(var(--rw-lh,44px) + 40px)}
 .rw-burst .rw-burst-k{stroke:#062624;stroke-width:3.4}
 @keyframes rw-disc-pop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
 @media (prefers-reduced-motion:reduce){.rw-burst .rw-burst-c,.rw-burst .rw-burst-k{animation:none}}
+/* form header: TU mark matches the height of the two text lines (height set from JS) */
+.rw-headline{display:flex!important;align-items:center!important;gap:12px!important}
+.rw-headline>.rw-mark-head{flex:none;margin:0!important;height:var(--rw-hh,40px)!important;width:calc(var(--rw-hh,40px) * .889)!important}
+.rw-headline>.rw-mark-head svg{width:100%!important;height:100%!important;display:block}
 </style>
 <script id="rw-js">/* Research widget — "What makes a Product Designer stand out?"
    Backend: Google Apps Script web app (see research-apps-script.gs).
@@ -3937,9 +3941,18 @@ body.rw-has-launch .top{bottom:calc(var(--rw-lh,44px) + 40px)}
     setLaunchHeight();
     if (S.mine) renderDone(false); else renderForm();
     document.addEventListener('keydown', onKey);
-    alignPanel(); requestAnimationFrame(alignPanel);
+    alignPanel(); requestAnimationFrame(alignPanel); sizeHeadMark();
   }
   // desktop: the form's bottom edge lines up with the bottom of the sidebar card
+  // the TU mark in the form header is as tall as the two text lines beside it
+  var hhObs = window.ResizeObserver ? new ResizeObserver(function (en) {
+    en.forEach(function (e) { var hl = e.target.closest('.rw-headline'); if (hl) hl.style.setProperty('--rw-hh', Math.round(e.target.getBoundingClientRect().height) + 'px'); });
+  }) : null;
+  function sizeHeadMark() {
+    var t = panel && panel.querySelector('.rw-headline>div'); if (!t) return;
+    t.closest('.rw-headline').style.setProperty('--rw-hh', Math.round(t.getBoundingClientRect().height) + 'px');
+    if (hhObs) hhObs.observe(t);
+  }
   function alignPanel() {
     if (!panel) return;
     var c = host && launch.querySelector('.rw-card');
@@ -3984,6 +3997,7 @@ body.rw-has-launch .top{bottom:calc(var(--rw-lh,44px) + 40px)}
       '<div class="rw-body">' + body + '</div>' + (foot ? '<div class="rw-foot">' + foot + '</div>' : '');
     panel.querySelector('[data-close]').addEventListener('click', closePanel);
     var t = panel.querySelector('.rw-title'); if (t) t.focus({ preventScroll: true });
+    sizeHeadMark();
   }
 
   /* ---------- icons and short labels ---------- */
