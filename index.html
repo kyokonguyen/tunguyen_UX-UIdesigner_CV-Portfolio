@@ -302,6 +302,35 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 @media (min-width:1101px){.h2-art{right:clamp(0px,calc(15vw - 150px),90px)}.h2-art img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 14%,#000 93%,transparent 100%)}.h2-cats{width:clamp(180px,12vw,300px)}}
 @media (min-width:901px) and (max-width:1100px){.h2-art{max-width:50%}.h2-title{font-size:9.6vw}.h2-copy{width:62%}}
 @media (max-width:520px){.h2-brand span{display:none}.h2-hi{font-size:20px}.h2-btn{width:100%;justify-content:center}.h2-chat{padding:8px 16px}.h2-brush{left:30%}}
+
+/* ===== hero character animation ===== */
+.h2-art{container-type:size}
+.h2-stage{position:absolute;right:0;bottom:0;width:min(100cqw,calc(100cqh * 1466 / 1282));aspect-ratio:1466/1282;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.h2-stage>img{position:absolute!important;inset:0;width:100%!important;height:100%!important;object-fit:fill!important}
+.h2-z{position:absolute;left:58.5%;top:49%;width:9%;height:12%;pointer-events:none}
+.h2-z i{position:absolute;left:0;bottom:0;font:italic 800 clamp(14px,1.9cqw,34px)/1 Inter,system-ui,sans-serif;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.75),0 0 12px rgba(95,224,214,.7);opacity:0}
+.h2-z i:nth-child(2){font-size:clamp(18px,2.5cqw,44px)}
+.h2-z i:nth-child(3){font-size:clamp(22px,3.1cqw,54px)}
+.h2-tw{position:absolute;left:var(--x);top:var(--y);width:clamp(16px,2.6cqw,40px);aspect-ratio:1;pointer-events:none;opacity:0;
+  background:radial-gradient(circle,#fff 0 12%,transparent 13%),conic-gradient(from 45deg,transparent 0 20%,rgba(223,250,247,.95) 25%,transparent 30% 45%,rgba(223,250,247,.95) 50%,transparent 55% 70%,rgba(223,250,247,.95) 75%,transparent 80% 95%,rgba(223,250,247,.95) 100%);
+  -webkit-mask:radial-gradient(circle,#000 30%,transparent 70%);mask:radial-gradient(circle,#000 30%,transparent 70%);filter:drop-shadow(0 0 6px rgba(95,224,214,.9))}
+.h2-tw-s{width:clamp(11px,1.7cqw,26px)}
+@media (prefers-reduced-motion:no-preference){
+  .h2-stage>img{transform-origin:50% 100%;animation:h2-breathe 5.5s ease-in-out infinite}
+  .h2-z i{animation:h2-zz 4.2s ease-out infinite}
+  .h2-z i:nth-child(2){animation-delay:1.4s}
+  .h2-z i:nth-child(3){animation-delay:2.8s}
+  .h2-tw{animation:h2-tw 3.6s ease-in-out var(--d) infinite}
+}
+@keyframes h2-breathe{0%,100%{transform:none}50%{transform:scale(1.006,1.012)}}
+@keyframes h2-zz{0%{opacity:0;transform:translate(0,0) rotate(-8deg) scale(.6)}15%{opacity:1}70%{opacity:.7}100%{opacity:0;transform:translate(120%,-260%) rotate(12deg) scale(1.1)}}
+@keyframes h2-tw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}45%{opacity:1;transform:scale(1) rotate(45deg)}60%{opacity:.9}}
+@media (max-width:900px){
+  .h2-art{container-type:normal}
+  .h2-stage{position:relative;width:100%}
+  .h2-z i{font-size:clamp(12px,3.4vw,22px)}.h2-z i:nth-child(2){font-size:clamp(14px,4.2vw,26px)}.h2-z i:nth-child(3){font-size:clamp(16px,5vw,30px)}
+  .h2-tw{width:clamp(10px,3.4vw,20px)}
+}
 /* ---------- Case-study content (rebuilt from Figma) ---------- */
 .content{container:cs/inline-size}
 .cs{width:100%;max-width:1302px;list-style-type:none;overflow-wrap:break-word;font-size:16px;line-height:1.6}
@@ -1378,7 +1407,7 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
         <a class="h2-btn h2-btn-line" href="#cv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>View my CV<svg class="h2-arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       </div>
     </div>
-    <div class="h2-art" aria-hidden="true"><img src="hero-illus.webp" srcset="hero-illus-sm.webp 733w, hero-illus.webp 1466w" sizes="(max-width:900px) 100vw, 60vw" width="1466" height="1282" alt="" fetchpriority="high" decoding="async"></div>
+    <div class="h2-art" aria-hidden="true"><div class="h2-stage"><img src="hero-illus.webp" srcset="hero-illus-sm.webp 733w, hero-illus.webp 1466w" sizes="(max-width:900px) 100vw, 60vw" width="1466" height="1282" alt="" fetchpriority="high" decoding="async"><span class="h2-z"><i>z</i><i>z</i><i>Z</i></span><span class="h2-tw" style="--x:74%;--y:6%;--d:0s"></span><span class="h2-tw" style="--x:46%;--y:18%;--d:1.3s"></span><span class="h2-tw" style="--x:76%;--y:44%;--d:2.4s"></span><span class="h2-tw h2-tw-s" style="--x:80%;--y:24%;--d:.7s"></span></div></div>
     <nav class="h2-cats" aria-label="What I do">
       <a href="#audit"><b>01</b>Product Design</a>
       <a href="#website"><b>02</b>UX/UI Design</a>
@@ -3195,6 +3224,14 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
     window.scrollTo({top: 0, behavior: reduce ? 'auto' : 'smooth'});
   });
 }
+</script>
+
+<script>
+(()=>{const st=document.querySelector('.h2-stage'),h=document.querySelector('.h2');
+if(!st||!h||matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(hover:hover) and (min-width:901px)').matches)return;
+let raf=0;h.addEventListener('pointermove',e=>{const r=h.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{st.style.transform=`translate(${(-x*12).toFixed(1)}px,${(-y*8).toFixed(1)}px)`;});});
+h.addEventListener('pointerleave',()=>{st.style.transform='';});})();
 </script>
 <style id="rw-css">/* ===== Research widget (rw-) ===== */
 .rw{--rw-bg:#232326;--rw-bg2:#2a2a2e;--rw-line:#38383e;--rw-line2:#4a4a52;--rw-text:#f4f4f5;--rw-soft:#b4b4bb;--rw-mute:#8c8c94;--rw-acc:var(--teal,#1cd3cd);--rw-acc-ink:#04201f;--rw-acc-bg:rgba(28,211,205,.1);--rw-err:#ff8a8a;
