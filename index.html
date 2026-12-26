@@ -186,6 +186,21 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
   .view.in{animation:fade .35s ease both}
   @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 }
+
+/* hero logo: draws itself on load (T bar, stem, U, then the dot pops); dot nods on hover */
+.logo-anim{overflow:visible}
+.logo-anim .la-bg{transform-origin:114px 90px;animation:la-bg .5s cubic-bezier(.2,.9,.3,1) both}
+.logo-anim path{stroke-dasharray:100 100}
+.logo-anim .la1{animation:la-draw .45s .35s cubic-bezier(.6,0,.3,1) both}
+.logo-anim .la2{animation:la-draw .4s .7s cubic-bezier(.6,0,.3,1) both}
+.logo-anim .la3{animation:la-draw .6s 1s cubic-bezier(.6,0,.3,1) both}
+.logo-anim .la4{transform-box:fill-box;transform-origin:center;animation:la-pop .45s 1.55s cubic-bezier(.3,1.8,.5,1) both}
+.logo-anim:hover .la4{animation:la-nod .6s ease-in-out}
+@keyframes la-bg{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+@keyframes la-draw{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes la-pop{0%{transform:scale(0);opacity:0}60%{opacity:1}100%{transform:scale(1);opacity:1}}
+@keyframes la-nod{0%,100%{transform:none}30%{transform:rotate(-18deg) translate(-2px,2px)}65%{transform:rotate(8deg)}}
+@media (prefers-reduced-motion:reduce){.logo-anim *{animation:none!important;stroke-dashoffset:0!important}}
 /* ---------- Case-study content (rebuilt from Figma) ---------- */
 .content{container:cs/inline-size}
 .cs{width:100%;max-width:1302px;list-style-type:none;overflow-wrap:break-word;font-size:16px;line-height:1.6}
@@ -1246,7 +1261,7 @@ h1{margin:0;display:flex;align-items:center;gap:calc(10 * var(--u));height:calc(
     <div class="row">
       <div class="text">
         <h1 id="title">
-          <img class="logo" src="logo.png" alt="Tu Cam" width="228" height="180">
+          <svg class="logo logo-anim" viewBox="0 0 228 180" width="228" height="180" role="img" aria-label="Tu Cam"><rect class="la-bg" width="228" height="180" fill="#1cd3cd"/><g transform="translate(34 0)" fill="none" stroke="#1e1e1e" stroke-width="24" stroke-linecap="round"><path class="la1" pathLength="100" d="M34 32H117"/><path class="la2" pathLength="100" d="M75.5 32V107"/><path class="la3" pathLength="100" d="M36 79V108.5A39.5 39.5 0 0 0 115 108.5"/><path class="la4" pathLength="100" d="M110 79L125 64"/></g></svg>
           <span class="poss">’s</span>
           <span class="word" id="word">Portfolio</span>
         </h1>
