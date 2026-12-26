@@ -433,6 +433,9 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 .h2-nav{order:-1}
 @media (min-width:1101px){.h2-nav{padding-left:0!important;border-left:0!important;padding-right:clamp(18px,2.2vw,44px);border-right:1px solid rgba(255,255,255,.25)}}
 @media (min-width:1101px){.h2-nav{border-right:0!important;padding-right:0}}
+
+/* "& Graphic" sized so "UX/UI & Graphic" spans the same width as "DESIGNER" */
+.h2-gr{vertical-align:baseline!important;letter-spacing:-.01em!important;margin-left:.18em!important;line-height:1}
 /* ---------- Case-study content (rebuilt from Figma) ---------- */
 .content{container:cs/inline-size}
 .cs{width:100%;max-width:1302px;list-style-type:none;overflow-wrap:break-word;font-size:16px;line-height:1.6}
@@ -3378,6 +3381,17 @@ const place=()=>{cats.style.removeProperty('--cats-left');
   art.style.setProperty('max-width',Math.round(w)+'px','important');};
 addEventListener('resize',place);addEventListener('hashchange',()=>setTimeout(place,60));
 if(document.fonts)document.fonts.ready.then(place);setTimeout(place,50);setTimeout(place,1200);})();
+</script>
+
+<script>
+(()=>{const l1=document.querySelector('.h2-l1'),l2=document.querySelector('.h2-l2'),gr=document.querySelector('.h2-gr'),home=document.getElementById('home');
+if(!l1||!l2||!gr)return;
+const w=el=>{const r=document.createRange();r.selectNodeContents(el);return r.getBoundingClientRect().width;};
+const fit=()=>{if(home.hidden)return;gr.style.fontSize='';
+  for(let i=0;i<3;i++){const target=w(l2),cur=w(l1),g=gr.getBoundingClientRect().width;if(!g||!target)return;
+    const fs=parseFloat(getComputedStyle(gr).fontSize);const want=g+(target-cur);gr.style.fontSize=(fs*want/g).toFixed(2)+'px';}};
+addEventListener('resize',fit);addEventListener('hashchange',()=>setTimeout(fit,60));
+if(document.fonts)document.fonts.ready.then(fit);setTimeout(fit,60);setTimeout(fit,1200);})();
 </script>
 <style id="rw-css">/* ===== Research widget (rw-) ===== */
 .rw{--rw-bg:#232326;--rw-bg2:#2a2a2e;--rw-line:#38383e;--rw-line2:#4a4a52;--rw-text:#f4f4f5;--rw-soft:#b4b4bb;--rw-mute:#8c8c94;--rw-acc:var(--teal,#1cd3cd);--rw-acc-ink:#04201f;--rw-acc-bg:rgba(28,211,205,.1);--rw-err:#ff8a8a;
