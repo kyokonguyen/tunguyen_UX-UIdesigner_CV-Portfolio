@@ -355,6 +355,16 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 @media (max-width:900px){.h2-stage{-webkit-mask-image:none;mask-image:none}.h2-art{max-width:none!important;right:auto!important}}
 @media (min-width:1301px) and (max-width:1760px){.h2-art{max-width:calc(58vw + 30px)!important}}
 @media (min-width:1101px) and (max-width:1700px){.h2-art{right:clamp(0px,calc(16vw - 120px),110px)}.h2-stage{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 95%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 95%,transparent 100%)}}
+
+/* ===== swap: illustration to the right edge, list between headline and illustration (desktop) ===== */
+@media (min-width:1101px){
+  .h2-art{right:0!important;translate:11% 0}
+  .h2-stage{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 9%)!important;mask-image:linear-gradient(90deg,transparent 0,#000 9%)!important}
+  .h2-title{font-size:clamp(58px,7vw,140px)!important}
+  .h2-cats{right:auto!important;top:var(--cats-top,40%)!important;left:var(--cats-left,auto);width:clamp(200px,12.5vw,260px)!important;padding:6px 18px;border-radius:16px;
+    background:linear-gradient(160deg,rgba(18,20,20,.55),rgba(6,7,7,.62));-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border:1px solid rgba(255,255,255,.1)}
+  .h2-cats a:last-child{border-bottom:0}
+}
 /* ---------- Case-study content (rebuilt from Figma) ---------- */
 .content{container:cs/inline-size}
 .cs{width:100%;max-width:1302px;list-style-type:none;overflow-wrap:break-word;font-size:16px;line-height:1.6}
@@ -3258,6 +3268,22 @@ if(!st||!h||matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia(
 let raf=0;h.addEventListener('pointermove',e=>{const r=h.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
 cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{st.style.transform=`translate(${(-x*8).toFixed(1)}px,${(-y*5).toFixed(1)}px)`;if(bg)bg.style.transform=`translate(${(-x*14).toFixed(1)}px,${(-y*9).toFixed(1)}px)`;});});
 h.addEventListener('pointerleave',()=>{st.style.transform='';if(bg)bg.style.transform='';});})();
+</script>
+
+<script>
+(()=>{const h=document.querySelector('.h2'),cats=document.querySelector('.h2-cats'),st=document.querySelector('.h2-stage'),tt=document.querySelector('.h2-title'),sub=document.querySelector('.h2-sub');
+if(!h||!cats||!st)return;
+const art=document.querySelector('.h2-art');
+const place=()=>{if(innerWidth<1101||h.closest('[hidden]')){cats.style.removeProperty('--cats-left');art.style.removeProperty('max-width');return;}
+  const hr=h.getBoundingClientRect(),cw=cats.offsetWidth;
+  const l2=tt.querySelector('.h2-l2'),rg=document.createRange();rg.selectNodeContents(l2);
+  const titleR=Math.max(rg.getBoundingClientRect().right,sub?sub.getBoundingClientRect().right:0)-hr.left;
+  const left=Math.round(titleR+36); cats.style.setProperty('--cats-left',left+'px');
+  // size the scene so Tu Cam starts just right of the list (her left edge is ~15.8% across the scene, scene is nudged 8% right)
+  const byH=((hr.height-96)/0.91)*1724/1288; const w=Math.min(byH,Math.max(480,(hr.width-(left+cw)-12)/0.64));
+  art.style.setProperty('max-width',Math.round(w)+'px','important');};
+addEventListener('resize',place);addEventListener('hashchange',()=>setTimeout(place,60));
+if(document.fonts)document.fonts.ready.then(place);setTimeout(place,50);setTimeout(place,1200);})();
 </script>
 <style id="rw-css">/* ===== Research widget (rw-) ===== */
 .rw{--rw-bg:#232326;--rw-bg2:#2a2a2e;--rw-line:#38383e;--rw-line2:#4a4a52;--rw-text:#f4f4f5;--rw-soft:#b4b4bb;--rw-mute:#8c8c94;--rw-acc:var(--teal,#1cd3cd);--rw-acc-ink:#04201f;--rw-acc-bg:rgba(28,211,205,.1);--rw-err:#ff8a8a;
