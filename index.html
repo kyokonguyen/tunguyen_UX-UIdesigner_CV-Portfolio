@@ -448,9 +448,9 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 .h2-scenebox{position:absolute;inset:0;overflow:hidden;z-index:0;pointer-events:none}
 .h2-scene{position:absolute;bottom:0;aspect-ratio:1752/840}
 .h2-scene-bg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.h2-scene-shade{position:absolute;inset:0;z-index:1;background:radial-gradient(9.5% 1.8% at 65.4% 86.8%,rgba(0,0,0,.55),transparent),radial-gradient(6.5% 1.8% at 54.3% 86%,rgba(0,0,0,.6),transparent),radial-gradient(7% 2% at 43% 90.3%,rgba(0,0,0,.6),transparent)}
+.h2-scene-shade{position:absolute;inset:0;z-index:1;background:radial-gradient(9.5% 1.8% at 65.9% 86.8%,rgba(0,0,0,.55),transparent),radial-gradient(6.5% 1.8% at 54.3% 86%,rgba(0,0,0,.6),transparent),radial-gradient(7% 2% at 43% 90.3%,rgba(0,0,0,.6),transparent)}
 .h2-scenebox.is-small .h2-scene-bg{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%);mask-image:linear-gradient(180deg,transparent 0,#000 14%)}
-.h2-scene .h2-stage{position:absolute!important;left:29.22%!important;top:24.2%!important;right:auto!important;bottom:auto!important;width:50.36%!important;height:auto;aspect-ratio:1724/1288;z-index:4;-webkit-mask-image:none!important;mask-image:none!important}
+.h2-scene .h2-stage{position:absolute!important;left:29.7%!important;top:24.2%!important;right:auto!important;bottom:auto!important;width:50.36%!important;height:auto;aspect-ratio:1724/1288;z-index:4;-webkit-mask-image:none!important;mask-image:none!important}
 .h2-scene .h2-ly-steps,.h2-scene .h2-wall,.h2-scene .h2-bg{display:none!important}
 .h2-scenebox::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
   background:linear-gradient(90deg,#0c0c0e 0,#0c0c0e var(--shade-0,0px),rgba(12,12,14,.7) var(--shade-a,24%),rgba(12,12,14,0) var(--shade-b,40%)),linear-gradient(180deg,rgba(12,12,14,.6) 0,rgba(12,12,14,0) 15%)}
@@ -463,7 +463,7 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 
 /* ===== animated Tu Cam (frame sequence) sitting on the lower step ===== */
 .h2-scene .h2-who{display:none!important}
-.h2-tu{position:absolute;left:37.91%;top:28.12%;width:23.94%;height:63.56%;z-index:3}
+.h2-tu{position:absolute;left:37.91%;top:28.62%;width:23.94%;height:63.56%;z-index:3}
 .h2-tu-in{position:absolute;inset:0;transform-origin:60% 98%}
 .h2-tuf{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity var(--fd,.28s) ease-in-out;-webkit-user-select:none;user-select:none}
 .h2-tuf.on{opacity:1}
@@ -487,6 +487,15 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 
 .h2-ctas-top{flex-wrap:nowrap!important;flex:none}
 @media (min-width:901px) and (max-width:1200px){.h2-ctas-top{gap:10px!important}.h2-ctas-top .h2-btn{padding:10px 16px!important;font-size:14px!important;gap:8px!important}.h2-top .h2-brandrow .h2-pf{font-size:clamp(40px,5.4vw,64px)!important}}
+
+/* logo: no depth/shadow; buttons: brand teal like case pages, no glow */
+.h2-tu3d .tu3-depth{display:none!important}
+.h2-btn{box-shadow:none!important}
+.h2-btn-fill{background:#1cd3cd!important;color:#0b1f1f!important}
+.h2-btn-fill:hover,.h2-btn-fill:focus-visible{background:#5ee6e1!important}
+@media (min-width:901px){.h2-top{padding-top:calc(clamp(28px,4.4vh,60px) + 32px)!important}}
+/* other pages' buttons take the hero's pill corners */
+.cl-btn,.cl-cta,.case-live{border-radius:999px!important}
 /* ---------- Case-study content (rebuilt from Figma) ---------- */
 .content{container:cs/inline-size}
 .cs{width:100%;max-width:1302px;list-style-type:none;overflow-wrap:break-word;font-size:16px;line-height:1.6}
@@ -3467,12 +3476,13 @@ addEventListener('resize',fit);addEventListener('hashchange',()=>setTimeout(fit,
 (()=>{const box=document.querySelector('.h2-tu');if(!box)return;const F={};box.querySelectorAll('.h2-tuf').forEach(i=>F[i.dataset.k]=i);F.b1=F.s1;
 if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 // [frame, hold ms, fade ms]
-const T=[['s1',2600,320],['s2',1100,300],['s3',900,280],['s4',800,260],['s5',1300,260],['s6',1500,220],['s5',500,220],['s3',600,260],['s2',700,280]];
+const T=[['s1',2800,700],['s2',1400,650],['s3',1100,600],['s4',1000,600],['s5',1500,600],['s6',1700,550],['s5',700,550],['s3',800,600],['s2',900,650]];
 let i=0,cur=F.b1,timer=0,started=false;
 const load=()=>Object.values(F).forEach(im=>{if(im.dataset.src){im.src=im.dataset.src;im.removeAttribute('data-src');}});
 const ready=()=>Object.values(F).every(im=>im.complete&&im.naturalWidth);
-const step=()=>{const [k,hold,fd]=T[i];const nx=F[k];
-  if(nx!==cur){nx.style.setProperty('--fd',fd+'ms');cur.style.setProperty('--fd',fd+'ms');nx.classList.add('on');const prev=cur;setTimeout(()=>{if(prev!==cur)prev.classList.remove('on');},fd);cur=nx;}
+let zc=2;const step=()=>{const [k,hold,fd]=T[i];const nx=F[k];
+  if(nx!==cur){const prev=cur;nx.style.transition='none';nx.style.opacity=0;nx.style.zIndex=++zc;nx.classList.add('on');void nx.offsetWidth;nx.style.transition='opacity '+fd+'ms cubic-bezier(.45,0,.55,1)';nx.style.opacity=1;
+    setTimeout(()=>{if(prev!==cur){prev.style.transition='none';prev.style.opacity=0;prev.classList.remove('on');}},fd+40);cur=nx;}
   i=(i+1)%T.length;timer=setTimeout(step,hold);};
 const go=()=>{if(started)return;if(!ready()){setTimeout(go,300);return;}started=true;timer=setTimeout(step,1600);};
 const vis=()=>{if(document.hidden){clearTimeout(timer);started=false;}else go();};
