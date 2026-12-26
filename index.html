@@ -472,6 +472,12 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 /* tagline brush centred under the text */
 .h2-tag{width:fit-content}
 .h2-brush{left:50%!important;translate:-50% 0}
+
+/* header: logo + 's Portfolio on the left, Work / About on the right */
+.h2-top{justify-content:space-between!important;align-items:center!important}
+.h2-top .h2-brandrow{margin:0!important}
+.h2-top .h2-nav{order:2!important;margin-left:auto}
+.h2-scenebox.is-small .h2-scene-bg{-webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.06) 6%,rgba(0,0,0,.2) 13%,rgba(0,0,0,.42) 20%,rgba(0,0,0,.66) 27%,rgba(0,0,0,.86) 34%,#000 42%)!important;mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.06) 6%,rgba(0,0,0,.2) 13%,rgba(0,0,0,.42) 20%,rgba(0,0,0,.66) 27%,rgba(0,0,0,.86) 34%,#000 42%)!important}
 /* ---------- Case-study content (rebuilt from Figma) ---------- */
 .content{container:cs/inline-size}
 .cs{width:100%;max-width:1302px;list-style-type:none;overflow-wrap:break-word;font-size:16px;line-height:1.6}
@@ -1531,17 +1537,7 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
   <div class="h2-scenebox" aria-hidden="true"><div class="h2-scene"><img class="h2-scene-bg" src="hero-bg.webp?v=5" srcset="hero-bg-sm.webp?v=5 1100w, hero-bg.webp?v=5 1752w" sizes="(max-width:900px) 1100px, 1752px" width="1752" height="840" alt="" decoding="async" fetchpriority="high"><div class="h2-scene-shade"></div><div class="h2-tu" aria-hidden="true"><div class="h2-tu-in"><img class="h2-tuf on" data-k="s1" src="tu6-s1.webp" width="381" height="485" alt="" decoding="async" fetchpriority="high"><img class="h2-tuf" data-k="s2" data-src="tu6-s2.webp" width="381" height="485" alt="" decoding="async"><img class="h2-tuf" data-k="s3" data-src="tu6-s3.webp" width="381" height="485" alt="" decoding="async"><img class="h2-tuf" data-k="s4" data-src="tu6-s4.webp" width="381" height="485" alt="" decoding="async"><img class="h2-tuf" data-k="s5" data-src="tu6-s5.webp" width="381" height="485" alt="" decoding="async"><img class="h2-tuf" data-k="s6" data-src="tu6-s6.webp" width="381" height="485" alt="" decoding="async"></div></div><div class="h2-stage"><svg class="h2-bg" viewBox="0 0 1724 1288" preserveAspectRatio="xMidYMid meet" aria-hidden="true"> <defs> <linearGradient id="h2c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a4d8cf"/><stop offset=".45" stop-color="#6fa8a1"/><stop offset="1" stop-color="#4c7a76"/></linearGradient> <linearGradient id="h2b" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3f3ee"/><stop offset="1" stop-color="#86d8cf"/></linearGradient> <linearGradient id="h2p" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stop-color="#a6e3dc"/><stop offset=".55" stop-color="#7fcac2"/><stop offset="1" stop-color="#5aa8a0"/></linearGradient> <linearGradient id="h2ps" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b7473"/><stop offset="1" stop-color="#2f4b4a"/></linearGradient> <linearGradient id="h2tf" gradientUnits="userSpaceOnUse" x1="40" y1="15" x2="80" y2="155"><stop offset="0" stop-color="#b2e3dc"/><stop offset=".5" stop-color="#93c9c1"/><stop offset="1" stop-color="#78b1a9"/></linearGradient> <linearGradient id="h2ts" gradientUnits="userSpaceOnUse" x1="30" y1="20" x2="140" y2="160"><stop offset="0" stop-color="#3a5a54"/><stop offset="1" stop-color="#1b2c29"/></linearGradient> <filter id="h2soft" filterUnits="userSpaceOnUse" x="-40" y="-40" width="260" height="260"><feGaussianBlur stdDeviation="18"/></filter> <g id="h2tu" fill="none" stroke-linecap="round" stroke-width="26"><path d="M34 32H117"/><path d="M75.5 32V107"/><path d="M36 79V108.5A39.5 39.5 0 0 0 115 108.5"/><path d="M108 81L121 67"/></g><g id="h2tuh" fill="none" stroke-linecap="round" stroke-width="7"><path d="M36 28H115"/><path d="M71.5 34V104"/><path d="M32 80V108.5A43 43 0 0 0 44 138"/><path d="M106 79L118 66"/></g><filter id="h2hl" filterUnits="userSpaceOnUse" x="-40" y="-40" width="260" height="260"><feGaussianBlur stdDeviation="2.2"/></filter> </defs>   <g class="h2-sh-prism"> <polygon points="1203,687 1500,800 1497,1019 990,1019 1000,930" fill="url(#h2p)"/> <polygon points="1500,800 1560,818 1556,1019 1497,1019" fill="url(#h2ps)"/> </g> </svg>
 <img class="h2-ly h2-wall" src="hero-wall.webp?v=2" style="left:11.253%;top:0%;width:88.747%;height:88.587%" width="1530" height="1141" alt="" decoding="async"><img class="h2-ly h2-ly-steps" src="hero-steps.webp" style="left:0.0%;top:78.882%;width:100.0%;height:21.118%" width="1724" height="272" alt="" decoding="async"><div class="h2-who"><img class="h2-ly h2-ly-girl" src="hero-girl.webp?v=5" style="left:15.777%;top:16.227%;width:71.636%;height:79.425%" width="1235" height="1023" alt="" decoding="async" fetchpriority="high"></div><div class="h2-kitty"><img class="h2-ly h2-ly-cat" src="hero-cat.webp?v=2" style="left:55.271%;top:60.137%;width:33.077%;height:20.376%" width="528" height="243" alt="" decoding="async"></div><span class="h2-z"><i>z</i><i>z</i><i>Z</i></span></div></div></div>
   <header class="h2-top">
-    <nav class="h2-topcats" aria-label="What I do">
-      <a href="#audit"><b>01</b>Product Design</a><a href="#website"><b>02</b>UX/UI Design</a><a href="#design-system"><b>03</b>Design System</a><a href="#branding"><b>04</b>Visual &amp; Brand</a><a href="#claude-design"><b>05</b>AI × Design</a>
-    </nav>
-    <nav class="h2-nav" aria-label="Main">
-      <a href="#audit">Work</a><a href="#cv">About</a>
-    </nav>
-  </header>
-
-  <section class="h2-hero" aria-labelledby="h2-title">
-    <div class="h2-copy">
-      <div class="h2-brandrow"><div class="h2-tu3d" aria-hidden="true"><svg viewBox="8 6 150 168" overflow="visible">
+    <div class="h2-brandrow"><div class="h2-tu3d" aria-hidden="true"><svg viewBox="8 6 150 168" overflow="visible">
 <defs>
 <g id="tu3g" fill="none" stroke-linecap="round" stroke-width="26"><path d="M34 32H117"/><path d="M75.5 32V107"/><path d="M36 79V108.5A39.5 39.5 0 0 0 115 108.5"/><path d="M108 81L121 67"/></g>
 <linearGradient id="tu3rim" gradientUnits="userSpaceOnUse" x1="30" y1="15" x2="120" y2="165"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".35" stop-color="#bafff8" stop-opacity=".7"/><stop offset="1" stop-color="#1cd3cd" stop-opacity=".55"/></linearGradient>
@@ -1566,6 +1562,15 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
   <use href="#tu3g" stroke="url(#tu3shine)" style="stroke-width:24" opacity=".8"/>
 </g>
 </svg><span class="tu3-tw" style="--x:96%;--y:4%;--d:2.2s"></span><span class="tu3-tw tu3-tw-s" style="--x:-4%;--y:58%;--d:3.4s"></span></div><p class="h2-pf"><span class="h2-pf-s">’s</span><span class="h2-pf-w">Portfolio</span></p></div>
+    
+    <nav class="h2-nav" aria-label="Main">
+      <a href="#audit">Work</a><a href="#cv">About</a>
+    </nav>
+  </header>
+
+  <section class="h2-hero" aria-labelledby="h2-title">
+    <div class="h2-copy">
+      
       <p class="h2-hi"><span class="h2-hi-t">Hi, I’m</span> <span class="h2-name">Tu Cam<svg class="h2-spark" viewBox="0 0 60 50" fill="none" stroke="#5fe0d6" stroke-width="4" stroke-linecap="round" aria-hidden="true"><path d="M8 28 22 6M24 34 50 20M28 44h22"/></svg></span></p>
       <h1 id="h2-title" class="h2-title" aria-label="UX/UI and Graphic Designer">
         <span class="h2-l1" aria-hidden="true">UX/UI<span class="h2-gr"><i>&amp;</i> Graphic</span></span>
@@ -3437,7 +3442,7 @@ const fit=()=>{if(h.closest('[hidden]'))return;const bw=box.clientWidth,bh=box.c
   const K=innerWidth>900?.9:1;let s=bh*K/BH,sw=BW*s,L,sh=bh*K;
   if(innerWidth<=900){L=bw/2-MID*sw;box.classList.remove('is-small');}
   else{const hr=box.getBoundingClientRect();let R=0;document.querySelectorAll('.h2-ctas,.h2-tag,.h2-l2,.h2-l1').forEach(el=>{const rg=document.createRange();rg.selectNodeContents(el);R=Math.max(R,rg.getBoundingClientRect().right-hr.left);});
-    const start=R+36,room=bw-12-start, maxW=room/(CATR-FEET);
+    const start=R+140,room=bw-12-start, maxW=room/(CATR-FEET);
     if(sw>maxW){sw=maxW;s=sw/BW;sh=BH*s;}
     box.classList.toggle('is-small',sh<bh-2);
     L=bw-sw;if(L+FEET*sw<start)L=start-FEET*sw;
