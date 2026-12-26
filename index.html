@@ -539,6 +539,9 @@ html body .cl-btn.nv-live-2{color:#5fe0d6!important}
 
 /* sidebar a touch darker */
 html body aside.side{background:linear-gradient(112.9deg,#161616 19.5%,#1f1f1f 80.5%)!important}
+
+/* outline buttons: same 3px gradient stroke as the CV timeline cards */
+html body .h2-btn-line::after,html body .cl-btn.nv-live-2::after,html body .cvx-step::after,html body .side-cv::after,html body .m-cv::after{padding:3px!important;inset:-1px!important;background:linear-gradient(135deg,#11726f 0%,#1cd3cd 55%,#11726f 100%)!important}
 /* ---------- Case-study content (rebuilt from Figma) ---------- */
 .content{container:cs/inline-size}
 .cs{width:100%;max-width:1302px;list-style-type:none;overflow-wrap:break-word;font-size:16px;line-height:1.6}
