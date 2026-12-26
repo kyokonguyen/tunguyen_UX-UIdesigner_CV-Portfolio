@@ -468,6 +468,10 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 .h2-tuf{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity var(--fd,.28s) ease-in-out;-webkit-user-select:none;user-select:none}
 .h2-tuf.on{opacity:1}
 @media (prefers-reduced-motion:no-preference){.h2-tu-in{animation:h2-breathe 5.5s ease-in-out infinite}}
+
+/* tagline brush centred under the text */
+.h2-tag{width:fit-content}
+.h2-brush{left:50%!important;translate:-50% 0}
 /* ---------- Case-study content (rebuilt from Figma) ---------- */
 .content{container:cs/inline-size}
 .cs{width:100%;max-width:1302px;list-style-type:none;overflow-wrap:break-word;font-size:16px;line-height:1.6}
@@ -3459,6 +3463,9 @@ const vis=()=>{if(document.hidden){clearTimeout(timer);started=false;}else go();
 addEventListener('load',()=>{load();go();});document.addEventListener('visibilitychange',vis);
 if(document.readyState==='complete'){load();go();}})();
 </script>
+<script>(()=>{const t=document.querySelector('.h2-tag'),b=t&&t.querySelector('.h2-brush');if(!b)return;
+const c=()=>{const rg=document.createRange();rg.setStart(t.firstChild,0);rg.setEndBefore(b);const rs=[...rg.getClientRects()];if(!rs.length)return;const L=Math.min(...rs.map(r=>r.left)),R=Math.max(...rs.map(r=>r.right)),tr=t.getBoundingClientRect();b.style.setProperty('left',((L+R)/2-tr.left)+'px','important');};
+addEventListener('resize',c);addEventListener('hashchange',()=>setTimeout(c,60));if(document.fonts)document.fonts.ready.then(c);c();setTimeout(c,800);})();</script>
 <style id="rw-css">/* ===== Research widget (rw-) ===== */
 .rw{--rw-bg:#232326;--rw-bg2:#2a2a2e;--rw-line:#38383e;--rw-line2:#4a4a52;--rw-text:#f4f4f5;--rw-soft:#b4b4bb;--rw-mute:#8c8c94;--rw-acc:var(--teal,#1cd3cd);--rw-acc-ink:#04201f;--rw-acc-bg:rgba(28,211,205,.1);--rw-err:#ff8a8a;
   font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--rw-text);-webkit-font-smoothing:antialiased}
