@@ -505,6 +505,9 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 html body .side-cv,html body .m-cv,html body .cvs-btn,html body .cv-talk,html body .side-cv::after,html body .m-cv::after,html body .cvs-btn::after,html body .cv-talk::after,html body .side-cv::before,html body .m-cv::before,html body .cvp .cv-links .cv-talk,html body .cvp .cv-links .cv-talk::after,html body .cvp .cv-links .cv-talk::before{border-radius:999px!important}
 /* smaller 's PORTFOLIO */
 @media (min-width:901px){.h2-top .h2-brandrow .h2-pf{font-size:clamp(36px,min(4.6vw,9.4vh),92px)!important}}
+
+/* 01-05 list removed everywhere (desktop top menu already gone) */
+.h2 .h2-cats{display:none!important}
 /* ---------- Case-study content (rebuilt from Figma) ---------- */
 .content{container:cs/inline-size}
 .cs{width:100%;max-width:1302px;list-style-type:none;overflow-wrap:break-word;font-size:16px;line-height:1.6}
@@ -3499,7 +3502,7 @@ addEventListener('load',()=>{load();go();});document.addEventListener('visibilit
 if(document.readyState==='complete'){load();go();}})();
 </script>
 <script>(()=>{const t=document.querySelector('.h2-tag'),b=t&&t.querySelector('.h2-brush');if(!b)return;
-const c=()=>{const rg=document.createRange();rg.setStart(t.firstChild,0);rg.setEndBefore(b);const rs=[...rg.getClientRects()];if(!rs.length)return;const L=Math.min(...rs.map(r=>r.left)),R=Math.max(...rs.map(r=>r.right)),tr=t.getBoundingClientRect();b.style.setProperty('left',(R-b.getBoundingClientRect().width/2-tr.left+(innerWidth>900?72:0))+'px','important');};
+const c=()=>{const rg=document.createRange();rg.setStart(t.firstChild,0);rg.setEndBefore(b);const rs=[...rg.getClientRects()];if(!rs.length)return;const L=Math.min(...rs.map(r=>r.left)),R=Math.max(...rs.map(r=>r.right)),tr=t.getBoundingClientRect();b.style.setProperty('left',(R-b.getBoundingClientRect().width/2-tr.left)+'px','important');};
 addEventListener('resize',c);addEventListener('hashchange',()=>setTimeout(c,60));if(document.fonts)document.fonts.ready.then(c);c();setTimeout(c,800);})();</script>
 <style id="rw-css">/* ===== Research widget (rw-) ===== */
 .rw{--rw-bg:#232326;--rw-bg2:#2a2a2e;--rw-line:#38383e;--rw-line2:#4a4a52;--rw-text:#f4f4f5;--rw-soft:#b4b4bb;--rw-mute:#8c8c94;--rw-acc:var(--teal,#1cd3cd);--rw-acc-ink:#04201f;--rw-acc-bg:rgba(28,211,205,.1);--rw-err:#ff8a8a;
