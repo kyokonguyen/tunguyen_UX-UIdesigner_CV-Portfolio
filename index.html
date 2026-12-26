@@ -4205,7 +4205,7 @@ body.rw-has-launch .top{bottom:calc(var(--rw-lh,44px) + 40px)}
       box.innerHTML = '<div class="rw-stats">' +
         '<div class="rw-stat"><b>' + n + '</b><span>Submissions</span></div>' +
         '<div class="rw-stat"><b>' + (+j.written || 0) + '</b><span>Written insights</span></div>' +
-        '<div class="rw-stat"><b>' + themes + '</b><span>Key themes' + (themes === '—' ? ' (in synthesis)' : '') + '</span></div></div>' +
+        '<div class="rw-stat"><b>' + themes + '</b><span>Key themes' + (themes === '—' ? (j.process && j.process.synthesize === 'in_progress' ? ' (in synthesis)' : ' (not grouped yet)') : '') + '</span></div></div>' +
         '<p class="rw-meta">Submissions aren’t unique people. Themes are grouped by hand.' + (j.updated ? ' Updated ' + esc(j.updated) + '.' : '') + '</p>';
     }).catch(function (err) {
       if (!panel || !box.isConnected) return;
