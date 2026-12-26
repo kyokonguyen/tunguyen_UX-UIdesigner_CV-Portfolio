@@ -463,7 +463,7 @@ a:hover>.h2-arw{transform:translate(2px,-2px)}
 
 /* ===== animated Tu Cam (frame sequence) sitting on the lower step ===== */
 .h2-scene .h2-who{display:none!important}
-.h2-tu{position:absolute;left:37.91%;top:32.62%;width:22.16%;height:58.85%;z-index:3}
+.h2-tu{position:absolute;left:37.91%;top:31.48%;width:22.16%;height:58.85%;z-index:3}
 .h2-tu-in{position:absolute;inset:0;transform-origin:60% 98%}
 .h2-tuf{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity var(--fd,.28s) ease-in-out;-webkit-user-select:none;user-select:none}
 .h2-tuf.on{opacity:1}
@@ -3442,7 +3442,7 @@ const fit=()=>{if(h.closest('[hidden]'))return;const bw=box.clientWidth,bh=box.c
   const K=innerWidth>900?.9:1;let s=bh*K/BH,sw=BW*s,L,sh=bh*K;
   if(innerWidth<=900){L=bw/2-MID*sw;box.classList.remove('is-small');}
   else{const hr=box.getBoundingClientRect();let R=0;document.querySelectorAll('.h2-ctas,.h2-tag,.h2-l2,.h2-l1').forEach(el=>{const rg=document.createRange();rg.selectNodeContents(el);R=Math.max(R,rg.getBoundingClientRect().right-hr.left);});
-    const start=R+140,room=bw-12-start, maxW=room/(CATR-FEET);
+    const start=R+260,room=bw-12-start, maxW=room/(CATR-FEET);
     if(sw>maxW){sw=maxW;s=sw/BW;sh=BH*s;}
     box.classList.toggle('is-small',sh<bh-2);
     L=bw-sw;if(L+FEET*sw<start)L=start-FEET*sw;
